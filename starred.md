@@ -2,7 +2,7 @@
 
 # 🌟 我的 GitHub 星标项目整理
 
-> 自动生成 · 最后更新：2026-11-29 · 总项目数：263
+> 自动生成 · 最后更新：2026-11-30 · 总项目数：263
 
 ## 📊 分类统计
 
@@ -11,9 +11,9 @@
 - **AI与自动化**：49 项
 - **数据库与数据**：6 项
 - **学习资料**：10 项
-- **游戏相关**：3 项
-- **健康生活**：3 项
 - **开发工具**：1 项
+- **健康生活**：3 项
+- **游戏相关**：3 项
 - **其他工具**：40 项
 
 <details>
@@ -54,14 +54,14 @@
   - [技术笔记](#技术笔记)
   - [教程与示例](#教程与示例)
   - [教程资源](#教程资源)
-- **[游戏相关](#游戏相关)**
-  - [游戏资源](#游戏资源)
-  - [游戏工具](#游戏工具)
+- **[开发工具](#开发工具)**
+  - [UI 组件库](#ui-组件库)
 - **[健康生活](#健康生活)**
   - [生活厨房](#生活厨房)
   - [智慧助手](#智慧助手)
-- **[开发工具](#开发工具)**
-  - [UI 组件库](#ui-组件库)
+- **[游戏相关](#游戏相关)**
+  - [游戏资源](#游戏资源)
+  - [游戏工具](#游戏工具)
 - **[其他工具](#其他工具)**
   - [Kotlin 项目](#kotlin-项目)
   - [JavaScript 项目](#javascript-项目)
@@ -96,95 +96,95 @@
 
 - **Topics:** `rss` `twitter` `weibo` `bilibili` `wechat` `zhihu` `pixiv` `dribbble` `instagram` `youtube` `douban` `v2ex` `telegram` `spotify` `tiktok` `lofter` `rsshub` `ximalaya` `magpie-plugin`
 - **Tags:** `typescript` `web`
-- ⭐ 47440 · 🍴 10322 · 📅 最后更新 2026-11-29 · 📦 [v2026.11.29-8786.gdd9a93e](https://github.com/DIYgod/RSSHub/releases/tag/v2026.11.29-8786.gdd9a93e)
+- ⭐ 47459 · 🍴 10327 · 📅 最后更新 2026-11-30 · 📦 [v2026.11.30-8798.ge5108a1](https://github.com/DIYgod/RSSHub/releases/tag/v2026.11.30-8798.ge5108a1)
 
 #### [lossless-cut](https://github.com/mifi/lossless-cut)
 > The swiss army knife of lossless video/audio editing
 
 - **Topics:** `video` `editor` `ffmpeg` `video-files` `cut` `codec` `player` `lossless` `video-editor` `losslesscut`
 - **Tags:** `typescript` `web`
-- ⭐ 46523 · 🍴 2378 · 📅 最后更新 2026-11-25 · 📦 [v3.70.2](https://github.com/mifi/lossless-cut/releases/tag/v3.70.2)
+- ⭐ 46544 · 🍴 2383 · 📅 最后更新 2026-11-25 · 📦 [v3.70.2](https://github.com/mifi/lossless-cut/releases/tag/v3.70.2)
 
 #### [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video)
 > 🚀 AI 全自动短视频引擎 \| AI Fully Automated Short Video Engine
 
 - **Topics:** `aigc` `comfyui` `image-generation` `tts` `video-generation`
 - **Tags:** `python`
-- ⭐ 30595 · 🍴 4433 · 📅 最后更新 2026-06-14 · 📦 [v0.1.15](https://github.com/ATH-MaaS/Pixelle-Video/releases/tag/v0.1.15)
+- ⭐ 30623 · 🍴 4442 · 📅 最后更新 2026-06-14 · 📦 [v0.1.15](https://github.com/ATH-MaaS/Pixelle-Video/releases/tag/v0.1.15)
 
 #### [HandBrake](https://github.com/HandBrake/HandBrake)
 > 知名的开源视频转换工具，支持多种视频格式转换，可自定义参数调整视频质量等。
 
 - **Topics:** `video-transcoding` `multi-platform` `gplv2`
 - **Tags:** `c`
-- ⭐ 25165 · 🍴 1773 · 📅 最后更新 2026-11-27 · 📦 [1.11.2](https://github.com/HandBrake/HandBrake/releases/tag/1.11.2)
+- ⭐ 25201 · 🍴 1774 · 📅 最后更新 2026-11-29 · 📦 [1.11.2](https://github.com/HandBrake/HandBrake/releases/tag/1.11.2)
 
 #### [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
 > The only downloader you need. 下载器的集大成者。
 
 - **Topics:** `downloader` `pyside6` `python` `qt` `software` `streaming` `async` `asyncio` `cross-platform` `pyqt` `quic` `http3` `bittorent` `fluent-design` `ftp` `react` `magnet` `download-manager` `bt`
 - **Tags:** `devops` `python` `web`
-- ⭐ 20653 · 🍴 1357 · 📅 最后更新 2026-11-28 · 📦 [v4.6.1](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/tag/v4.6.1)
+- ⭐ 21410 · 🍴 1451 · 📅 最后更新 2026-11-30 · 📦 [v4.6.2](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/tag/v4.6.2)
 
 #### [OpenEmu](https://github.com/OpenEmu/OpenEmu)
 > 🕹 Retro video game emulation for macOS
 
 - **Topics:** `openemu` `objective-c` `macos` `emulation` `emulator` `retrogaming`
 - **Tags:** `swift`
-- ⭐ 17888 · 🍴 1361 · 📅 最后更新 2025-10-22 · 📦 [v2.4.1](https://github.com/OpenEmu/OpenEmu/releases/tag/v2.4.1)
+- ⭐ 17889 · 🍴 1362 · 📅 最后更新 2025-10-22 · 📦 [v2.4.1](https://github.com/OpenEmu/OpenEmu/releases/tag/v2.4.1)
 
 #### [OpenCreator](https://github.com/krillinai/OpenCreator)
 > Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
 
 - **Topics:** `video-transcription` `video-translation` `dubbing` `localization` `tts` `agent-skills` `codex-cli` `deskop-app` `image-generation` `skills` `video-editing` `video-generation`
 - **Tags:** `cli` `devops` `typescript` `web`
-- ⭐ 14582 · 🍴 1649 · 📅 最后更新 2026-11-25 · 📦 [v3.3.4](https://github.com/krillinai/OpenCreator/releases/tag/v3.3.4)
+- ⭐ 14603 · 🍴 1651 · 📅 最后更新 2026-11-30 · 📦 [v3.3.4](https://github.com/krillinai/OpenCreator/releases/tag/v3.3.4)
 
 #### [视频字幕移除工具](https://github.com/YaoFANGUK/video-subtitle-remover)
 > AI驱动的视频字幕检测与移除工具
 
 - **Topics:** `ai` `deepleanring` `vsr` `sub-remove` `subtile`
 - **Tags:** `python`
-- ⭐ 13959 · 🍴 1732 · 📅 最后更新 2026-06-30 · 📦 [1.4.0](https://github.com/YaoFANGUK/video-subtitle-remover/releases/tag/1.4.0)
+- ⭐ 13967 · 🍴 1733 · 📅 最后更新 2026-06-30 · 📦 [1.4.0](https://github.com/YaoFANGUK/video-subtitle-remover/releases/tag/1.4.0)
 
 #### [抖音下载器](https://github.com/jiji262/douyin-downloader)
 > A practical Douyin downloader for both single-item and profile batch downloads, with progress display, retries, SQLite deduplication, and browser fallback support. 抖音批量下载工具，支持视频、图集、合集、音乐(原声)。
 
 - **Tags:** `automation` `python`
-- ⭐ 12712 · 🍴 1944 · 📅 最后更新 2026-11-29 · 📦 [desktop-v0.15.3](https://github.com/jiji262/douyin-downloader/releases/tag/desktop-v0.15.3)
+- ⭐ 12720 · 🍴 1944 · 📅 最后更新 2026-11-29 · 📦 [desktop-v0.15.4](https://github.com/jiji262/douyin-downloader/releases/tag/desktop-v0.15.4)
 
 #### [rayburst](https://github.com/AnInsomniacy/rayburst)
 > Redefining the open-source download manager
 
 - **Tags:** `typescript` `web`
-- ⭐ 11751 · 🍴 366 · 📅 最后更新 2026-11-27 · 📦 [v4.1.3](https://github.com/AnInsomniacy/rayburst/releases/tag/v4.1.3)
+- ⭐ 11771 · 🍴 368 · 📅 最后更新 2026-11-30 · 📦 [v4.1.3](https://github.com/AnInsomniacy/rayburst/releases/tag/v4.1.3)
 
 #### [mediago](https://github.com/mediago-dev/mediago)
 > Cross-platform video downloader — sniff and grab m3u8/HLS streams, Bilibili, YouTube and more. Desktop + Docker + 🦞.
 
 - **Topics:** `m3u8` `m3u8-downloader` `electron` `video` `hls` `downloader` `m3u8download` `bilibili` `youtube`
 - **Tags:** `devops` `typescript` `web`
-- ⭐ 9424 · 🍴 833 · 📅 最后更新 2026-11-28 · 📦 [v3.5.0](https://github.com/mediago-dev/mediago/releases/tag/v3.5.0)
+- ⭐ 9425 · 🍴 833 · 📅 最后更新 2026-11-28 · 📦 [v3.5.0](https://github.com/mediago-dev/mediago/releases/tag/v3.5.0)
 
 #### [go-music-dl](https://github.com/guohuiyuan/go-music-dl)
 > 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443
 
 - **Topics:** `go` `music` `ai-agent` `apple-music` `bilibili` `cli` `cross-platform` `desktop-app` `golang` `kugou` `kuwo` `migu` `music-downloader` `music-player` `music-search` `netease-music` `qq-music` `spotify` `tui` `web`
 - **Tags:** `cli` `go`
-- ⭐ 6893 · 🍴 658 · 📅 最后更新 2026-11-28 · 📦 [v1.1.7](https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.7)
+- ⭐ 6929 · 🍴 662 · 📅 最后更新 2026-11-30 · 📦 [v1.1.8](https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8)
 
 #### [Screenbox](https://github.com/huynhsontung/Screenbox)
 > LibVLC-based media player for the Universal Windows Platform
 
 - **Topics:** `csharp` `media-player` `uwp` `vlc` `dotnet` `multimedia` `player`
 - **Tags:** `c#`
-- ⭐ 4767 · 🍴 223 · 📅 最后更新 2026-11-28 · 📦 [v0.24.0](https://github.com/huynhsontung/Screenbox/releases/tag/v0.24.0)
+- ⭐ 4773 · 🍴 223 · 📅 最后更新 2026-11-30 · 📦 [v0.24.0](https://github.com/huynhsontung/Screenbox/releases/tag/v0.24.0)
 
 #### [Tomato-Novel-Downloader](https://github.com/zhongbai2333/Tomato-Novel-Downloader)
 > 番茄小说下载器不精简版
 
 - **Tags:** `rust`
-- ⭐ 4356 · 🍴 411 · 📅 最后更新 2026-11-26 · 📦 [v2.5.0](https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/tag/v2.5.0)
+- ⭐ 4369 · 🍴 413 · 📅 最后更新 2026-11-26 · 📦 [v2.5.0](https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/tag/v2.5.0)
 
 #### [biu](https://github.com/wood3n/biu)
 > Bilibili音乐播放器
@@ -197,21 +197,21 @@
 > AIMedia 是一款自动抓取热点，AI创作文章，自动发布的集成软件。支持头条，小红书，公众号等
 
 - **Tags:** `typescript` `web`
-- ⭐ 2635 · 🍴 378 · 📅 最后更新 2026-11-04 · 📦 [v1.0.7](https://github.com/Anning01/AIMedia/releases/tag/v1.0.7)
+- ⭐ 2638 · 🍴 378 · 📅 最后更新 2026-11-04 · 📦 [v1.0.7](https://github.com/Anning01/AIMedia/releases/tag/v1.0.7)
 
 #### [UserScripts](https://github.com/ChinaGodMan/UserScripts)
 > 🐒一些修改自网络的油猴脚本 Some Tampermonkey scripts modified from the internet
 
 - **Topics:** `tampermonkey` `userscripts` `violentmonkey` `greasyfork` `greasymonkey` `userjs` `chatgpt` `github` `greasyfork-script` `missav-downloader` `popup-window` `csdn` `google` `greasyfork-org` `translation` `webpage` `chinese-translation` `hightlight` `scrollbar`
 - **Tags:** `javascript` `nlp` `web`
-- ⭐ 2163 · 🍴 163 · 📅 最后更新 2026-11-25 · 📦 无 Release
+- ⭐ 2164 · 🍴 164 · 📅 最后更新 2026-11-25 · 📦 无 Release
 
 #### [NipaPlay-Reload](https://github.com/AimesSoft/NipaPlay-Reload)
 > NipaPlay-Reload 是一个现代化的跨平台本地视频播放器，支持 Windows、macOS、Linux、Android 和 iOS。集成了弹幕显示、多格式字幕支持、多音频轨道切换，新番查看等功能，支持挂载Emby/Jellyfin媒体库。采用 Flutter +rust开发，提供统一的用户体验。
 
 - **Topics:** `bangumi` `dandanplay` `danmaku` `dart` `flutter` `video` `nipaplay` `mpv` `rust`
 - **Tags:** `dart`
-- ⭐ 1891 · 🍴 130 · 📅 最后更新 2026-11-28 · 📦 [v1.11.12](https://github.com/AimesSoft/NipaPlay-Reload/releases/tag/v1.11.12)
+- ⭐ 1894 · 🍴 130 · 📅 最后更新 2026-11-28 · 📦 [v1.11.12](https://github.com/AimesSoft/NipaPlay-Reload/releases/tag/v1.11.12)
 
 #### [clipsketch-ai](https://github.com/RanFeng/clipsketch-ai)
 > 将视频瞬间转化为手绘故事 Turn Video Moments into Hand-Drawn Stories
@@ -223,7 +223,7 @@
 > 一键批量下载豆包/Dola无水印图片/视频资源、强制生成15秒视频的浏览器扩展/油猴脚本。
 
 - **Tags:** `typescript` `web`
-- ⭐ 1805 · 🍴 180 · 📅 最后更新 2026-10-10 · 📦 [v2.1.1](https://github.com/LauZzL/doubao-downloader/releases/tag/v2.1.1)
+- ⭐ 1806 · 🍴 180 · 📅 最后更新 2026-10-10 · 📦 [v2.1.1](https://github.com/LauZzL/doubao-downloader/releases/tag/v2.1.1)
 
 #### [直播录制工具](https://github.com/chenfan0/fideo-live-record)
 > 视频直播录制相关工具
@@ -237,7 +237,7 @@
 
 - **Topics:** `draw` `canvas` `paint` `screen-capture` `scroll-capture` `video`
 - **Tags:** `c++`
-- ⭐ 1604 · 🍴 190 · 📅 最后更新 2026-10-14 · 📦 [2.5.15](https://github.com/xland/ScreenCapture/releases/tag/2.5.15)
+- ⭐ 1605 · 🍴 190 · 📅 最后更新 2026-10-14 · 📦 [2.5.15](https://github.com/xland/ScreenCapture/releases/tag/2.5.15)
 
 #### [bilibili-API-collect](https://github.com/pskdje/bilibili-API-collect)
 > 仓库SocialSisterYi/bilibili-API-collect的贡献者复刻，基础内容同步在master分支于2026年1月25日。main分支用于额外存档部分外部资源，若只要原始仓库存档应使用master分支。
@@ -260,55 +260,55 @@
 
 - **Topics:** `music-player` `javascript` `electron` `vue`
 - **Tags:** `typescript` `web`
-- ⭐ 55778 · 🍴 7169 · 📅 最后更新 2026-11-28 · 📦 [v2.12.7](https://github.com/lyswhut/lx-music-desktop/releases/tag/v2.12.7)
+- ⭐ 55824 · 🍴 7174 · 📅 最后更新 2026-11-28 · 📦 [v2.12.7](https://github.com/lyswhut/lx-music-desktop/releases/tag/v2.12.7)
 
 #### [lx-music-mobile](https://github.com/lyswhut/lx-music-mobile)
 > 一个基于 React native 开发的音乐软件
 
 - **Topics:** `javascript` `react-native-app` `music-player`
 - **Tags:** `typescript` `web`
-- ⭐ 19684 · 🍴 2266 · 📅 最后更新 2026-11-28 · 📦 [v1.9.3](https://github.com/lyswhut/lx-music-mobile/releases/tag/v1.9.3)
+- ⭐ 19727 · 🍴 2269 · 📅 最后更新 2026-11-29 · 📦 [v1.9.4](https://github.com/lyswhut/lx-music-mobile/releases/tag/v1.9.4)
 
 #### [Alger音乐播放器](https://github.com/algerkong/AlgerMusicPlayer)
 > 音乐播放软件
 
 - **Topics:** `alger` `music` `music-player`
 - **Tags:** `typescript` `web`
-- ⭐ 17976 · 🍴 1487 · 📅 最后更新 2026-11-20 · 📦 [v5.1.0](https://github.com/algerkong/AlgerMusicPlayer/releases/tag/v5.1.0)
+- ⭐ 18012 · 🍴 1488 · 📅 最后更新 2026-11-20 · 📦 [v5.1.0](https://github.com/algerkong/AlgerMusicPlayer/releases/tag/v5.1.0)
 
 #### [keep-alive](https://github.com/Huibq/keep-alive)
 > 洛雪音乐音源、MusicFree音源、落雪音乐音源
 
 - **Tags:** `javascript` `web`
-- ⭐ 7854 · 🍴 411 · 📅 最后更新 2026-01-21 · 📦 无 Release
+- ⭐ 7864 · 🍴 411 · 📅 最后更新 2026-01-21 · 📦 无 Release
 
 #### [MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic)
 > 一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports  Windows / macOS / Linux / Web :electron:
 
 - **Topics:** `kugou` `music` `linux` `macos` `vue3` `windows` `moekoe` `electron`
 - **Tags:** `cli` `devops` `vue` `web`
-- ⭐ 7312 · 🍴 464 · 📅 最后更新 2026-11-25 · 📦 [v1.7.2](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/tag/v1.7.2)
+- ⭐ 7325 · 🍴 467 · 📅 最后更新 2026-11-25 · 📦 [v1.7.2](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/tag/v1.7.2)
 
 #### [podcastfy](https://github.com/souzatharsis/podcastfy)
 > An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI
 
 - **Topics:** `elevenlabs` `gemini` `genai` `notebooklm` `openai` `podcast`
 - **Tags:** `python`
-- ⭐ 6868 · 🍴 802 · 📅 最后更新 2026-05-04 · 📦 [v0.4.0](https://github.com/souzatharsis/podcastfy/releases/tag/v0.4.0)
+- ⭐ 6870 · 🍴 802 · 📅 最后更新 2026-05-04 · 📦 [v0.4.0](https://github.com/souzatharsis/podcastfy/releases/tag/v0.4.0)
 
 #### [any-listen](https://github.com/any-listen/any-listen)
 > A cross-platform private music playback service
 
 - **Topics:** `music-player` `nas` `any-listen`
 - **Tags:** `typescript` `web`
-- ⭐ 5128 · 🍴 257 · 📅 最后更新 2026-11-28 · 📦 无 Release
+- ⭐ 5155 · 🍴 261 · 📅 最后更新 2026-11-28 · 📦 无 Release
 
 #### [BetterLyrics](https://github.com/jayfunc/BetterLyrics)
 > An elegant and deeply customizable lyrics visualizer & versatile music player, built with WinUI3/Win2D \| 一款优雅且高度自定义的歌词可视化与全能音乐播放应用，基于 WinUI3/Win2D 构建
 
 - **Topics:** `lyrics` `winui3` `csharp` `win2d` `lrc` `music` `fluent-design` `apple-music` `foobar2000` `kugou-music` `potplayer` `qq-music` `spotify` `lx-music` `musicbee` `netease-cloud-music` `ttml` `itunes` `windows`
 - **Tags:** `c#` `ml`
-- ⭐ 2252 · 🍴 67 · 📅 最后更新 2026-11-29 · 📦 [v1.3.556.0](https://github.com/jayfunc/BetterLyrics/releases/tag/v1.3.556.0)
+- ⭐ 2257 · 🍴 67 · 📅 最后更新 2026-11-30 · 📦 [v1.3.556.0](https://github.com/jayfunc/BetterLyrics/releases/tag/v1.3.556.0)
 
 #### [Musicxx 拟声](https://github.com/coolight7/musicxx)
 > 音乐播放或处理相关工具
@@ -322,21 +322,21 @@
 
 - **Topics:** `ceru-music`
 - **Tags:** `typescript` `web`
-- ⭐ 2089 · 🍴 118 · 📅 最后更新 2026-11-28 · 📦 [v2.6.1](https://github.com/timeshiftsauce/CeruMusic/releases/tag/v2.6.1)
+- ⭐ 2092 · 🍴 118 · 📅 最后更新 2026-11-28 · 📦 [v2.6.1](https://github.com/timeshiftsauce/CeruMusic/releases/tag/v2.6.1)
 
 #### [lx-netease-music-mobile](https://github.com/souvenp/lx-netease-music-mobile)
 > 无描述
 
 - **Topics:** `music-player`
 - **Tags:** `typescript` `web`
-- ⭐ 928 · 🍴 79 · 📅 最后更新 2026-11-20 · 📦 [v1.8.88](https://github.com/souvenp/lx-netease-music-mobile/releases/tag/v1.8.88)
+- ⭐ 928 · 🍴 80 · 📅 最后更新 2026-11-20 · 📦 [v1.8.88](https://github.com/souvenp/lx-netease-music-mobile/releases/tag/v1.8.88)
 
 #### [MiraiPlayer](https://github.com/XiangZi7/MiraiPlayer)
 > 一款融合简约美学、毛玻璃、Liquid Glass 液态玻璃与 Pop Art 波普艺术风格的高颜值桌面音乐播放器，支持网易云音乐、酷狗音乐、酷我音乐。
 
 - **Topics:** `music` `player` `vue` `css` `js` `tauri`
 - **Tags:** `vue` `web`
-- ⭐ 464 · 🍴 90 · 📅 最后更新 2026-11-27 · 📦 [v0.1.10](https://github.com/XiangZi7/MiraiPlayer/releases/tag/v0.1.10)
+- ⭐ 464 · 🍴 90 · 📅 最后更新 2026-11-30 · 📦 [v0.1.10](https://github.com/XiangZi7/MiraiPlayer/releases/tag/v0.1.10)
 
 #### [CyreneMusic](https://github.com/moraxs/CyreneMusic)
 > flutter开发的第三方音乐播放器
@@ -366,26 +366,26 @@
 
 - **Topics:** `userscript` `bilibili` `tampermonkey`
 - **Tags:** `typescript` `web`
-- ⭐ 31246 · 🍴 1844 · 📅 最后更新 2026-11-24 · 📦 [v2.12.0](https://github.com/the1812/Bilibili-Evolved/releases/tag/v2.12.0)
+- ⭐ 31255 · 🍴 1845 · 📅 最后更新 2026-11-24 · 📦 [v2.12.0](https://github.com/the1812/Bilibili-Evolved/releases/tag/v2.12.0)
 
 #### [B站工具专业版](https://github.com/RayWangQvQ/BiliBiliToolPro)
 > B站自动签到、刷经验等功能工具
 
 - **Topics:** `bilibili` `netcore` `blazor` `quartz-net` `serilog`
 - **Tags:** `c#` `devops`
-- ⭐ 9247 · 🍴 1922 · 📅 最后更新 2026-11-16 · 📦 [4.2.3](https://github.com/RayWangQvQ/BiliBiliToolPro/releases/tag/4.2.3)
+- ⭐ 9247 · 🍴 1922 · 📅 最后更新 2026-11-30 · 📦 [4.2.3](https://github.com/RayWangQvQ/BiliBiliToolPro/releases/tag/4.2.3)
 
 #### [B站笔记工具](https://github.com/JefferyHcool/BiliNote)
 > B站视频笔记辅助工具
 
 - **Tags:** `python`
-- ⭐ 7841 · 🍴 997 · 📅 最后更新 2026-09-01 · 📦 [v2.4.5](https://github.com/JefferyHcool/BiliNote/releases/tag/v2.4.5)
+- ⭐ 7851 · 🍴 998 · 📅 最后更新 2026-09-01 · 📦 [v2.4.5](https://github.com/JefferyHcool/BiliNote/releases/tag/v2.4.5)
 
 #### [下载姬](https://github.com/yaobiao131/downkyicore)
 > 支持多平台动漫资源下载的核心组件
 
 - **Topics:** `bilibili` `avalonia`
-- ⭐ 7484 · 🍴 587 · 📅 最后更新 2026-07-06 · 📦 无 Release
+- ⭐ 7482 · 🍴 587 · 📅 最后更新 2026-07-06 · 📦 无 Release
 
 #### [哔哩哔哩工具箱](https://github.com/btjawa/BiliTools)
 > 本项目已停止维护。
@@ -397,7 +397,7 @@
 
 - **Topics:** `bilibili` `download` `downloader` `gui` `naive-ui` `rust` `tauri` `tauri-app` `vue`
 - **Tags:** `rust` `web`
-- ⭐ 2428 · 🍴 165 · 📅 最后更新 2026-08-25 · 📦 [v0.2.1](https://github.com/lanyeeee/bilibili-video-downloader/releases/tag/v0.2.1)
+- ⭐ 2428 · 🍴 166 · 📅 最后更新 2026-08-25 · 📦 [v0.2.1](https://github.com/lanyeeee/bilibili-video-downloader/releases/tag/v0.2.1)
 
 #### [Bilibili AI Skip](https://github.com/qingmeng1/bilijump-ai)
 > 一个使用 AI 自动跳过 Bilibili 视频植入广告的扩展程序。
@@ -446,35 +446,35 @@
 
 - **Topics:** `android` `cross-platform` `danmaku` `flutter` `windows` `ios` `linux-desktop` `macos`
 - **Tags:** `dart`
-- ⭐ 44524 · 🍴 1542 · 📅 最后更新 2026-11-26 · 📦 [2.4.7](https://github.com/Predidit/Kazumi/releases/tag/2.4.7)
+- ⭐ 44703 · 🍴 1555 · 📅 最后更新 2026-11-29 · 📦 [2.4.7](https://github.com/Predidit/Kazumi/releases/tag/2.4.7)
 
 #### [Animeko](https://github.com/open-ani/animeko)
 > 集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform
 
 - **Topics:** `anime` `compose` `kotlin` `android` `bangumi` `compose-multiplatform` `macos` `video` `windows` `bittorrent` `danmaku` `jetpack-compose` `kotlin-multiplatform` `ani` `bt` `player` `torrent` `ios` `linux`
 - **Tags:** `kotlin`
-- ⭐ 22163 · 🍴 674 · 📅 最后更新 2026-11-29 · 📦 [v6.4.1](https://github.com/open-ani/animeko/releases/tag/v6.4.1)
+- ⭐ 22206 · 🍴 675 · 📅 最后更新 2026-11-29 · 📦 [v6.4.1](https://github.com/open-ani/animeko/releases/tag/v6.4.1)
 
 #### [Vnera](https://github.com/venera-app/venera)
 > A comic app
 
 - **Topics:** `android-app` `comic` `flutter` `ios-app` `linux` `macos-app` `windows-app`
 - **Tags:** `dart`
-- ⭐ 11532 · 🍴 692 · 📅 最后更新 2026-04-05 · 📦 [v1.6.3](https://github.com/venera-app/venera/releases/tag/v1.6.3)
+- ⭐ 11535 · 🍴 697 · 📅 最后更新 2026-04-05 · 📦 [v1.6.3](https://github.com/venera-app/venera/releases/tag/v1.6.3)
 
 #### [AniCh](https://github.com/Sle2p/AniCh)
 > 动漫追更与管理工具
 
 - **Topics:** `anime` `bangumi` `danmaku` `acg` `anime4k` `anime-chan` `anime-channel`
 - **Tags:** `dart`
-- ⭐ 8702 · 🍴 176 · 📅 最后更新 2026-11-27 · 📦 [1.5.28](https://github.com/Sle2p/AniCh/releases/tag/1.5.28)
+- ⭐ 8745 · 🍴 176 · 📅 最后更新 2026-11-27 · 📦 [1.5.28](https://github.com/Sle2p/AniCh/releases/tag/1.5.28)
 
 #### [小猫影视](https://github.com/waifu-project/movie)
 > 小猫影视是一款全平台的影视播放器, 支持 VOD/JS 扩展源
 
 - **Topics:** `flutter` `getx`
 - **Tags:** `typescript` `web`
-- ⭐ 2191 · 🍴 217 · 📅 最后更新 2026-03-27 · 📦 [release-v2.6.1](https://github.com/waifu-project/movie/releases/tag/release-v2.6.1)
+- ⭐ 2192 · 🍴 217 · 📅 最后更新 2026-03-27 · 📦 [release-v2.6.1](https://github.com/waifu-project/movie/releases/tag/release-v2.6.1)
 
 #### [LaQoo](https://github.com/laqoome/LaQoo)
 > 【LaQoo】一个简洁的播放动漫的App，支持下载，弹幕等功能
@@ -497,28 +497,28 @@
 
 - **Topics:** `android-tv` `tv-box` `tv` `android` `apk` `app`
 - **Tags:** `javascript` `web`
-- ⭐ 29743 · 🍴 3898 · 📅 最后更新 2026-11-27 · 📦 无 Release
+- ⭐ 29848 · 🍴 3908 · 📅 最后更新 2026-11-30 · 📦 无 Release
 
 #### [Kodi](https://github.com/xbmc/xbmc)
 > 开源媒体中心软件
 
 - **Topics:** `kodi` `home-theater` `media-center` `multimedia` `c-plus-plus` `python` `xml` `android` `linux` `ios` `macos` `windows-desktop` `windows-uwp` `entertainment-hub` `xbmc` `media-player` `hacktoberfest`
 - **Tags:** `c++` `ml`
-- ⭐ 21566 · 🍴 6701 · 📅 最后更新 2026-11-29 · 📦 [21.3-Omega](https://github.com/xbmc/xbmc/releases/tag/21.3-Omega)
+- ⭐ 21578 · 🍴 6703 · 📅 最后更新 2026-11-29 · 📦 [21.3-Omega](https://github.com/xbmc/xbmc/releases/tag/21.3-Omega)
 
 #### [IPTV源集合](https://github.com/HerbertHe/iptv-sources)
 > IPTV直播源汇总
 
 - **Topics:** `iptv` `iptv-channels` `iptv-m3u` `m3u` `kodi` `tvbox` `diyp` `docker`
 - **Tags:** `devops` `typescript` `web`
-- ⭐ 9092 · 🍴 1558 · 📅 最后更新 2026-11-29 · 📦 无 Release
+- ⭐ 9092 · 🍴 1559 · 📅 最后更新 2026-11-30 · 📦 无 Release
 
 #### [油桃TV](https://github.com/VonChange/utao)
 > 油桃TV 电视浏览器 可看各大卫视CCTV直播 无需电视VIP 适配爱奇艺等主流视频平台
 
 - **Topics:** `android` `android-tv` `iqiyi` `tv` `cctv`
 - **Tags:** `javascript` `web`
-- ⭐ 4635 · 🍴 338 · 📅 最后更新 2026-08-21 · 📦 [release-202412](https://github.com/VonChange/utao/releases/tag/release-202412)
+- ⭐ 4663 · 🍴 339 · 📅 最后更新 2026-08-21 · 📦 [release-202412](https://github.com/VonChange/utao/releases/tag/release-202412)
 
 #### [AudioVisual](https://github.com/RemotePinee/AudioVisual)
 > 仓库已停止维护
@@ -529,7 +529,7 @@
 > TaoSync 是一个支持内置存储引擎与 OpenList/AList v3+ 的自动化同步工具/TaoSync is an automated synchronization tool with a built-in storage engine and support for OpenList/AList v3+.
 
 - **Tags:** `python`
-- ⭐ 1576 · 🍴 133 · 📅 最后更新 2026-11-29 · 📦 [v0.5.2](https://github.com/dr34m-cn/taosync/releases/tag/v0.5.2)
+- ⭐ 1578 · 🍴 134 · 📅 最后更新 2026-11-30 · 📦 [v0.5.2](https://github.com/dr34m-cn/taosync/releases/tag/v0.5.2)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#影音娱乐">⬆️ 返回分类</a>
@@ -545,26 +545,26 @@
 > 开源电子书阅读器
 
 - **Tags:** `kotlin`
-- ⭐ 47315 · 🍴 5632 · 📅 最后更新 2026-05-27 · 📦 无 Release
+- ⭐ 47322 · 🍴 5635 · 📅 最后更新 2026-05-27 · 📦 无 Release
 
 #### [阅读](https://github.com/hectorqin/reader)
 > 无描述
 
 - **Tags:** `typescript` `web`
-- ⭐ 11120 · 🍴 5460 · 📅 最后更新 2026-11-29 · 📦 [v1.0.0](https://github.com/hectorqin/reader/releases/tag/v1.0.0)
+- ⭐ 11122 · 🍴 5458 · 📅 最后更新 2026-11-29 · 📦 [v1.0.0](https://github.com/hectorqin/reader/releases/tag/v1.0.0)
 
 #### [So Novel](https://github.com/freeok/so-novel)
 > 小说下载｜网文下载 \| 网络小说
 
 - **Topics:** `content-export` `document-parser` `ebook` `offline-reader` `cli` `tui` `novel`
 - **Tags:** `cli` `java`
-- ⭐ 9182 · 🍴 774 · 📅 最后更新 2026-11-24 · 📦 [v1.12.1](https://github.com/freeok/so-novel/releases/tag/v1.12.1)
+- ⭐ 9191 · 🍴 775 · 📅 最后更新 2026-11-24 · 📦 [v1.12.1](https://github.com/freeok/so-novel/releases/tag/v1.12.1)
 
 #### [SageRead](https://github.com/xincmm/sageread)
 > 一款 AI 辅助阅读器，三栏设计实现笔记、阅读、对话同屏交互，让深度阅读更高效
 
 - **Tags:** `typescript` `web`
-- ⭐ 783 · 🍴 85 · 📅 最后更新 2025-10-11 · 📦 [v0.1.3](https://github.com/xincmm/sageread/releases/tag/v0.1.3)
+- ⭐ 784 · 🍴 85 · 📅 最后更新 2025-10-11 · 📦 [v0.1.3](https://github.com/xincmm/sageread/releases/tag/v0.1.3)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#影音娱乐">⬆️ 返回分类</a>
@@ -581,20 +581,20 @@
 
 - **Topics:** `fitness` `fitness-app` `dataset` `exercise-database` `exercises` `gym` `json` `react-native` `workout` `logpress`
 - **Tags:** `devops` `html` `ml` `web`
-- ⭐ 24180 · 🍴 3112 · 📅 最后更新 2026-07-16 · 📦 无 Release
+- ⭐ 24209 · 🍴 3113 · 📅 最后更新 2026-07-16 · 📦 无 Release
 
 #### [RunCat365](https://github.com/runcat-dev/RunCat365)
 > A cute running cat animation on your windows taskbar.
 
 - **Tags:** `c#`
-- ⭐ 10382 · 🍴 850 · 📅 最后更新 2026-10-19 · 📦 [3.5.0](https://github.com/runcat-dev/RunCat365/releases/tag/3.5.0)
+- ⭐ 10381 · 🍴 850 · 📅 最后更新 2026-10-19 · 📦 [3.5.0](https://github.com/runcat-dev/RunCat365/releases/tag/3.5.0)
 
 #### [comic-translate](https://github.com/ogkalu2/comic-translate)
 > AI comic and manga translator app/browser extension for automatically translating comics, manga, manhwa, BDs, fumetti, and more in multiple languages and formats (Images, PDF, EPUB, CBR, CBZ etc).
 
 - **Topics:** `comics` `computer-vision` `deep-learning` `gui` `machine-translation` `manga` `manhwa` `neural-network` `ocr` `python` `pytorch` `text-detection` `translation` `webtoons` `inpainting` `anime` `manhua` `segmentation` `text-segmentation` `pyside6`
 - **Tags:** `ml` `python`
-- ⭐ 3026 · 🍴 351 · 📅 最后更新 2026-11-09 · 📦 [v3.0.3](https://github.com/ogkalu2/comic-translate/releases/tag/v3.0.3)
+- ⭐ 3028 · 🍴 352 · 📅 最后更新 2026-11-09 · 📦 [v3.0.3](https://github.com/ogkalu2/comic-translate/releases/tag/v3.0.3)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#影音娱乐">⬆️ 返回分类</a>
@@ -610,7 +610,7 @@
 > ✨ 一款小白也能轻松使用的漫画翻译工具，旨在帮助漫画爱好者轻松跨越语言障碍，畅享原汁原味的日文漫画。  利用先进的 AI 技术，智能检测漫画中的对话气泡，精准识别日文文本，并快速翻译成流畅自然的中文。  ✨ 无论是图片还是 PDF 格式的漫画，Saber-Translator 都能轻松应对，让你无压力阅读心爱的漫画作品。在线体验：https://saber.mashirosaber.work/
 
 - **Tags:** `python`
-- ⭐ 3762 · 🍴 137 · 📅 最后更新 2026-11-29 · 📦 [v3.5.15](https://github.com/MashiroSaber03/Saber-Translator/releases/tag/v3.5.15)
+- ⭐ 3763 · 🍴 137 · 📅 最后更新 2026-11-30 · 📦 [v3.5.15](https://github.com/MashiroSaber03/Saber-Translator/releases/tag/v3.5.15)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#影音娱乐">⬆️ 返回分类</a>
@@ -646,206 +646,206 @@
 
 - **Topics:** `ai` `assistant` `own-your-data` `personal` `crustacean` `molty` `openclaw`
 - **Tags:** `typescript` `web`
-- ⭐ 395413 · 🍴 83024 · 📅 最后更新 2026-11-29 · 📦 [v2026.11.12](https://github.com/openclaw/openclaw/releases/tag/v2026.11.12)
+- ⭐ 395449 · 🍴 83029 · 📅 最后更新 2026-11-30 · 📦 [v2026.11.12](https://github.com/openclaw/openclaw/releases/tag/v2026.11.12)
 
 #### [cc-switch](https://github.com/farion1231/cc-switch)
 > A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 
 - **Topics:** `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code`
 - **Tags:** `devops` `rust`
-- ⭐ 157869 · 🍴 10319 · 📅 最后更新 2026-11-29 · 📦 [v4.0.44](https://github.com/farion1231/cc-switch/releases/tag/v4.0.44)
+- ⭐ 158091 · 🍴 10330 · 📅 最后更新 2026-11-30 · 📦 [v4.0.45](https://github.com/farion1231/cc-switch/releases/tag/v4.0.45)
 
 #### [微软PowerToys](https://github.com/microsoft/PowerToys)
 > Windows系统增强工具集（窗口管理、快捷键等）
 
 - **Topics:** `powertoys` `desktop` `windows` `fancyzones` `microsoft-powertoys` `powerrename` `keyboard-manager` `color-picker` `command-palette` `windows-10` `windows-11` `advanced-paste`
 - **Tags:** `c`
-- ⭐ 141522 · 🍴 8741 · 📅 最后更新 2026-11-29 · 📦 [v0.102.3101](https://github.com/microsoft/PowerToys/releases/tag/v0.102.3101)
+- ⭐ 141582 · 🍴 8747 · 📅 最后更新 2026-11-30 · 📦 [v0.102.3101](https://github.com/microsoft/PowerToys/releases/tag/v0.102.3101)
 
 #### [daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
 > LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 
 - **Topics:** `aigc` `llm` `quant` `quantitative-trading` `a-stock` `ai-agent` `quantitative-finance`
 - **Tags:** `devops` `ml` `python`
-- ⭐ 75226 · 🍴 58984 · 📅 最后更新 2026-11-29 · 📦 [v3.35.0](https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.35.0)
+- ⭐ 75403 · 🍴 59099 · 📅 最后更新 2026-11-29 · 📦 [v3.35.0](https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.35.0)
 
 #### [VibeVoice](https://github.com/microsoft/VibeVoice)
 > Open-Source Frontier Voice AI
 
 - **Tags:** `python`
-- ⭐ 57619 · 🍴 6505 · 📅 最后更新 2026-10-08 · 📦 无 Release
+- ⭐ 57635 · 🍴 6507 · 📅 最后更新 2026-10-08 · 📦 无 Release
 
 #### [new-api](https://github.com/QuantumNous/new-api)
 > Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
 
 - **Topics:** `claude` `gemini` `openai` `rerank` `ai-gateway` `deepseek` `newapi` `api-management` `llm-gateway` `model-routing` `self-hosted`
 - **Tags:** `go` `ml`
-- ⭐ 52693 · 🍴 12902 · 📅 最后更新 2026-11-27 · 📦 [v1.0.0-rc.52](https://github.com/QuantumNous/new-api/releases/tag/v1.0.0-rc.52)
+- ⭐ 52745 · 🍴 12916 · 📅 最后更新 2026-11-27 · 📦 [v1.0.0-rc.52](https://github.com/QuantumNous/new-api/releases/tag/v1.0.0-rc.52)
 
 #### [airi](https://github.com/moeru-ai/airi)
 > 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.
 
 - **Topics:** `ai-vtuber` `live2d` `neuro-sama` `neurosama` `vrm` `vtuber` `grok-companion` `ai-companion` `digital-life` `openclaw` `airi`
 - **Tags:** `typescript` `web`
-- ⭐ 51877 · 🍴 5220 · 📅 最后更新 2026-11-29 · 📦 [v0.15.4](https://github.com/moeru-ai/airi/releases/tag/v0.15.4)
+- ⭐ 51900 · 🍴 5226 · 📅 最后更新 2026-11-30 · 📦 [v0.15.4](https://github.com/moeru-ai/airi/releases/tag/v0.15.4)
 
 #### [siyuan](https://github.com/siyuan-note/siyuan)
 > An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
 
 - **Topics:** `note-taking` `local-first` `knowledge-base` `markdown` `self-hosted` `siyuan` `ai-agent` `mcp` `agentic-ai` `workspace` `mindmap`
 - **Tags:** `typescript` `web`
-- ⭐ 47450 · 🍴 3140 · 📅 最后更新 2026-11-29 · 📦 [v3.8.12](https://github.com/siyuan-note/siyuan/releases/tag/v3.8.12)
+- ⭐ 47464 · 🍴 3140 · 📅 最后更新 2026-11-30 · 📦 [v3.8.12](https://github.com/siyuan-note/siyuan/releases/tag/v3.8.12)
 
 #### [gkd](https://github.com/gkd-kit/gkd)
 > 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 \| An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules
 
 - **Topics:** `android` `kotlin` `kotlin-multiplatform` `compose` `accessibility` `webassembly` `jetpack-compose` `kotlin-js` `auto` `click` `compose-multiplatform`
 - **Tags:** `cli` `kotlin`
-- ⭐ 45587 · 🍴 2167 · 📅 最后更新 2026-11-13 · 📦 [v1.13.2](https://github.com/gkd-kit/gkd/releases/tag/v1.13.2)
+- ⭐ 45637 · 🍴 2169 · 📅 最后更新 2026-11-13 · 📦 [v1.13.2](https://github.com/gkd-kit/gkd/releases/tag/v1.13.2)
 
 #### [便捷系统工具](https://github.com/cjpais/Handy)
 > 系统便捷操作相关工具集
 
 - **Topics:** `speech-to-text` `tauri-v2` `accessibility` `cross-platform`
 - **Tags:** `rust`
-- ⭐ 40667 · 🍴 3842 · 📅 最后更新 2026-11-27 · 📦 [v0.10.2](https://github.com/cjpais/Handy/releases/tag/v0.10.2)
+- ⭐ 40783 · 🍴 3853 · 📅 最后更新 2026-11-27 · 📦 [v0.10.2](https://github.com/cjpais/Handy/releases/tag/v0.10.2)
 
 #### [Rufus](https://github.com/pbatard/rufus)
 > 使用USB制作系统安装器
 
 - **Topics:** `usb` `iso` `bootable-drives` `mbr` `uefi` `bios` `boot` `windows` `syslinux` `freedos` `grub` `grub4dos` `sha1` `sha256` `md5` `gpt` `windows-to-go` `persistence` `secure-boot` `rufus`
 - **Tags:** `c` `nlp`
-- ⭐ 38533 · 🍴 3214 · 📅 最后更新 2026-11-26 · 📦 [v4.16](https://github.com/pbatard/rufus/releases/tag/v4.16)
+- ⭐ 38547 · 🍴 3214 · 📅 最后更新 2026-11-26 · 📦 [v4.16](https://github.com/pbatard/rufus/releases/tag/v4.16)
 
 #### [PicGo](https://github.com/Molunerfinn/PicGo)
 > :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.
 
 - **Topics:** `electron` `electron-app` `electron-vue` `vue` `qiniu` `tencent-cos` `github` `smms` `upyun` `weibo` `aliyun-oss` `imgur` `imgur-uploader` `cloudflare-r2` `image` `imageuploader` `s3-uploader` `dsh-plugin`
 - **Tags:** `devops` `typescript` `web`
-- ⭐ 27528 · 🍴 2340 · 📅 最后更新 2026-11-17 · 📦 [v3.0.4](https://github.com/Molunerfinn/PicGo/releases/tag/v3.0.4)
+- ⭐ 27531 · 🍴 2340 · 📅 最后更新 2026-11-17 · 📦 [v3.0.4](https://github.com/Molunerfinn/PicGo/releases/tag/v3.0.4)
 
 #### [pot-desktop](https://github.com/pot-app/pot-desktop)
 > 🌈一个跨平台的划词翻译和OCR软件 \| A cross-platform software for text translation and recognition.
 
 - **Topics:** `translation` `pot` `tauri` `translate` `pot-app` `ocr` `linux` `macos` `windows` `recognize` `tts`
 - **Tags:** `javascript` `web`
-- ⭐ 19311 · 🍴 1102 · 📅 最后更新 2026-07-04 · 📦 [3.0.7](https://github.com/pot-app/pot-desktop/releases/tag/3.0.7)
+- ⭐ 19309 · 🍴 1102 · 📅 最后更新 2026-07-04 · 📦 [3.0.7](https://github.com/pot-app/pot-desktop/releases/tag/3.0.7)
 
 #### [OpenRA](https://github.com/OpenRA/OpenRA)
 > Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.
 
 - **Topics:** `game-engine` `strategy-game-engine` `csharp` `cross-platform` `dotnet` `openra` `game` `engine` `real-time-strategy` `command-and-conquer` `red-alert` `tiberian-dawn` `dune-2000` `rts` `hacktoberfest`
 - **Tags:** `c#`
-- ⭐ 17864 · 🍴 3131 · 📅 最后更新 2026-11-22 · 📦 [release-20250330](https://github.com/OpenRA/OpenRA/releases/tag/release-20250330)
+- ⭐ 17873 · 🍴 3131 · 📅 最后更新 2026-11-22 · 📦 [release-20250330](https://github.com/OpenRA/OpenRA/releases/tag/release-20250330)
 
 #### [SurfSense](https://github.com/MODSetter/SurfSense)
 > Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9
 
 - **Topics:** `rag` `notebooklm` `notebooklm-alternative` `self-hosted` `self-hosted-ai` `air-gapped` `document-ai` `electron` `flashcards` `legal-ai` `local-ai` `local-first` `local-llm` `mcp` `mcp-server` `notebooklm-mcp` `offline` `ollama` `privacy` `private-ai`
 - **Tags:** `ml` `python`
-- ⭐ 17218 · 🍴 1693 · 📅 最后更新 2026-11-26 · 📦 [v2.4.0](https://github.com/MODSetter/SurfSense/releases/tag/v2.4.0)
+- ⭐ 17251 · 🍴 1698 · 📅 最后更新 2026-11-26 · 📦 [v2.4.0](https://github.com/MODSetter/SurfSense/releases/tag/v2.4.0)
 
 #### [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2)
 > An open source re-implementation of RollerCoaster Tycoon 2 🎢
 
 - **Topics:** `c-plus-plus` `game` `openrct2` `cmake` `roller-coaster` `visual-studio` `roller-coaster-tycoon` `msbuild` `windows` `linux` `multiplayer` `server` `sdl2` `opengl` `simulation` `cpp` `discord` `hacktoberfest`
 - **Tags:** `c++`
-- ⭐ 16618 · 🍴 1983 · 📅 最后更新 2026-11-29 · 📦 [v0.5.7](https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.5.7)
+- ⭐ 16623 · 🍴 1982 · 📅 最后更新 2026-11-30 · 📦 [v0.5.7](https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.5.7)
 
 #### [quarkdown](https://github.com/iamgio/quarkdown)
 > 🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases.
 
 - **Topics:** `markdown` `markup-language` `paper` `scripting-language` `slides` `presentations` `typesetting` `typesetting-system` `pdf` `compiler` `markup` `knowledge-management` `static-site-generator` `documentation` `wiki`
 - **Tags:** `kotlin`
-- ⭐ 16420 · 🍴 524 · 📅 最后更新 2026-11-26 · 📦 [v2.8.0](https://github.com/iamgio/quarkdown/releases/tag/v2.8.0)
+- ⭐ 16423 · 🍴 525 · 📅 最后更新 2026-11-26 · 📦 [v2.8.0](https://github.com/iamgio/quarkdown/releases/tag/v2.8.0)
 
 #### [Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber)
 > Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms
 
 - **Topics:** `ai-vtuber` `ai-waifu` `ai` `neuro-sama` `chatbots` `live2d` `live2d-web` `llm` `ollama` `ai-companion`
 - **Tags:** `automation` `ml` `python`
-- ⭐ 15059 · 🍴 1825 · 📅 最后更新 2026-05-15 · 📦 [v1.2.1](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1)
+- ⭐ 15074 · 🍴 1835 · 📅 最后更新 2026-05-15 · 📦 [v1.2.1](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases/tag/v1.2.1)
 
 #### [openage](https://github.com/SFTtech/openage)
 > Clone of the Age of Empires II engine 🚀 
 
 - **Topics:** `game` `engine` `python` `c-plus-plus` `qt` `nyan` `opengl` `openage` `age-of-empires` `cmake` `multiplayer` `linux` `game-engine` `entity-component-system` `rts-engine` `cpp` `game-development` `cpp20` `hacktoberfest`
 - **Tags:** `python`
-- ⭐ 14652 · 🍴 1292 · 📅 最后更新 2026-11-22 · 📦 [v0.6.0](https://github.com/SFTtech/openage/releases/tag/v0.6.0)
+- ⭐ 14652 · 🍴 1293 · 📅 最后更新 2026-11-22 · 📦 [v0.6.0](https://github.com/SFTtech/openage/releases/tag/v0.6.0)
 
 #### [PairDrop](https://github.com/schlagmichdoch/PairDrop)
 > PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.
 
 - **Topics:** `nodejs` `pwa` `webrtc` `websockets` `file-sharing` `indexeddb`
 - **Tags:** `javascript` `web`
-- ⭐ 11917 · 🍴 735 · 📅 最后更新 2026-11-26 · 📦 [v1.11.3](https://github.com/schlagmichdoch/PairDrop/releases/tag/v1.11.3)
+- ⭐ 11929 · 🍴 737 · 📅 最后更新 2026-11-26 · 📦 [v1.11.3](https://github.com/schlagmichdoch/PairDrop/releases/tag/v1.11.3)
 
 #### [DevilutionX](https://github.com/diasurgical/DevilutionX)
 > Diablo build for modern operating systems
 
 - **Topics:** `diablo` `game` `debian` `devilution` `homebrew` `hacktoberfest` `hacktober`
 - **Tags:** `c++`
-- ⭐ 10060 · 🍴 1114 · 📅 最后更新 2026-11-27 · 📦 [1.5.5](https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5)
+- ⭐ 10065 · 🍴 1115 · 📅 最后更新 2026-11-29 · 📦 [1.5.5](https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5)
 
 #### [云存储工具](https://github.com/jiangrui1994/CloudSaver)
 > 一个基于 Vue 3 + Express 的网盘资源搜索与转存工具。
 
 - **Tags:** `vue` `web`
-- ⭐ 9484 · 🍴 786 · 📅 最后更新 2026-11-21 · 📦 无 Release
+- ⭐ 9488 · 🍴 786 · 📅 最后更新 2026-11-21 · 📦 无 Release
 
 #### [ZyperWin++](https://github.com/ZyperWave/ZyperWinOptimize)
 > ZyperWin++是一个轻便的Windows优化工具，适用于Win7-Win11最新版的优化，包括性能优化、服务项优化、垃圾清理等操作，还支持系统激活和Office快速安装。
 
 - **Tags:** `c#`
-- ⭐ 8562 · 🍴 487 · 📅 最后更新 2025-10-07 · 📦 [v4.1](https://github.com/ZyperWave/ZyperWinOptimize/releases/tag/v4.1)
+- ⭐ 8558 · 🍴 486 · 📅 最后更新 2025-10-07 · 📦 [v4.1](https://github.com/ZyperWave/ZyperWinOptimize/releases/tag/v4.1)
 
 #### [Throne](https://github.com/throneproj/Throne)
 > Cross-platform GUI proxy utility (Empowered by sing-box)
 
 - **Topics:** `clash` `linux` `macos` `nekobox` `nekoray` `proxy` `sing-box` `v2ray` `vpn` `windows` `amneziawg`
 - **Tags:** `c++`
-- ⭐ 8128 · 🍴 472 · 📅 最后更新 2026-11-27 · 📦 [1.4.5](https://github.com/throneproj/Throne/releases/tag/1.4.5)
+- ⭐ 8167 · 🍴 474 · 📅 最后更新 2026-11-29 · 📦 [1.4.5](https://github.com/throneproj/Throne/releases/tag/1.4.5)
 
 #### [boxplayer](https://github.com/gaozhangmin/boxplayer)
 > BoxPlayer - 聚合网盘管理+影视聚合 支持 Windows Linux iOS macOS tvOS Android
 
 - **Topics:** `electron-app` `linux` `macos` `typescript` `vue3` `windows`
 - **Tags:** `typescript` `web`
-- ⭐ 8015 · 🍴 505 · 📅 最后更新 2026-11-28 · 📦 [v5.0.51](https://github.com/gaozhangmin/boxplayer/releases/tag/v5.0.51)
+- ⭐ 8032 · 🍴 508 · 📅 最后更新 2026-11-30 · 📦 [v5.0.51](https://github.com/gaozhangmin/boxplayer/releases/tag/v5.0.51)
 
 #### [Shizuku](https://github.com/thedjchi/Shizuku)
 > Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
 
 - **Tags:** `kotlin`
-- ⭐ 7143 · 🍴 243 · 📅 最后更新 2026-07-15 · 📦 [v13.7.0-thedjchi](https://github.com/thedjchi/Shizuku/releases/tag/v13.7.0-thedjchi)
+- ⭐ 7156 · 🍴 243 · 📅 最后更新 2026-07-15 · 📦 [v13.7.0-thedjchi](https://github.com/thedjchi/Shizuku/releases/tag/v13.7.0-thedjchi)
 
 #### [AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)
 > 众多优秀广告规则的上游、开源社区中最棒的广告过滤器之一。适配AdGuard/Home/DNS、AdAway、hosts、Mosdns、ClashMeta、QuantumultX等主流广告拦截工具/代理工具。
 
 - **Topics:** `adblock` `adblock-list` `adguard` `adguard-blocklist` `adguardhome` `clash` `dnsmasq` `filters` `mihomo` `dns` `smartdns` `python` `filterlist`
 - **Tags:** `adblock filter list`
-- ⭐ 6906 · 🍴 179 · 📅 最后更新 2026-11-22 · 📦 [1.7.9-release](https://github.com/TG-Twilight/AWAvenue-Ads-Rule/releases/tag/1.7.9-release)
+- ⭐ 6920 · 🍴 179 · 📅 最后更新 2026-11-22 · 📦 [1.7.9-release](https://github.com/TG-Twilight/AWAvenue-Ads-Rule/releases/tag/1.7.9-release)
 
 #### [Neo-Store](https://github.com/NeoApplications/Neo-Store)
 > An F-Droid client with modern UI and an arsenal of extra features.
 
 - **Topics:** `hacktoberfest` `android` `f-droid` `foss`
 - **Tags:** `cli` `kotlin`
-- ⭐ 5762 · 🍴 200 · 📅 最后更新 2026-10-23 · 📦 [1.3.3](https://github.com/NeoApplications/Neo-Store/releases/tag/1.3.3)
+- ⭐ 5768 · 🍴 200 · 📅 最后更新 2026-10-23 · 📦 [1.3.3](https://github.com/NeoApplications/Neo-Store/releases/tag/1.3.3)
 
 #### [Mouser](https://github.com/TomBadash/Mouser)
 > A lightweight, open-source, fully local alternative to Logitech Options+ for remapping Logitech HID++ mice.
 
 - **Topics:** `logitech` `mouse-remapping` `mx-master` `automation` `controler` `linux` `logi` `logitech-options` `macos` `mx-master-3s` `mx-master-4` `productivity` `python` `free` `linux-app` `macos-app` `mouse` `open-source`
 - **Tags:** `automation` `python`
-- ⭐ 5401 · 🍴 217 · 📅 最后更新 2026-11-29 · 📦 [v3.7.4](https://github.com/TomBadash/Mouser/releases/tag/v3.7.4)
+- ⭐ 5404 · 🍴 217 · 📅 最后更新 2026-11-29 · 📦 [v3.7.4](https://github.com/TomBadash/Mouser/releases/tag/v3.7.4)
 
 #### [dpanel](https://github.com/donknap/dpanel)
 > 轻量化 docker 可视化管理面板。lightweight  panel for docker
 
 - **Topics:** `docker` `docker-container` `docker-deployment` `docker-image` `docker-management-tool` `docker-tool` `docker-ui` `dockerfile` `dpanel` `go` `portainer` `ant-design` `react` `docker-panel` `1panel` `casaos-appstore` `1panel-appstore`
 - **Tags:** `devops` `go` `web`
-- ⭐ 4185 · 🍴 274 · 📅 最后更新 2026-11-27 · 📦 [v1.11.3](https://github.com/donknap/dpanel/releases/tag/v1.11.3)
+- ⭐ 4187 · 🍴 274 · 📅 最后更新 2026-11-27 · 📦 [v1.11.3](https://github.com/donknap/dpanel/releases/tag/v1.11.3)
 
 #### [apkupdater](https://github.com/rumboalla/apkupdater)
 > APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps.
@@ -859,13 +859,13 @@
 
 - **Topics:** `ai` `ai-agents` `clawdbot` `discord` `discord-bot` `multi-agent` `tutorial` `ai-orchestration` `autonomous-agents` `llm` `openclaw` `workflow-automation` `ai-collaboration` `ancient-china` `ming-dynasty` `ai-court` `imperial-china` `liu-bu-zhi` `san-sheng-liu-bu` `six-ministries`
 - **Tags:** `automation` `devops` `ml` `typescript` `web`
-- ⭐ 2716 · 🍴 259 · 📅 最后更新 2026-05-22 · 📦 [v3.0](https://github.com/wanikua/danghuangshang/releases/tag/v3.0)
+- ⭐ 2715 · 🍴 259 · 📅 最后更新 2026-05-22 · 📦 [v3.0](https://github.com/wanikua/danghuangshang/releases/tag/v3.0)
 
 #### [ColorTxt](https://github.com/ssnangua/ColorTxt)
 > 「彩读 3.0 书源 × AI+」——一款会给内容上色的本地 TXT 小说阅读器，带给你不一样的阅读体验！（也支持打开常见的电子书格式，如 .epub）。还有章节识别、简繁互转、划线标注、记笔记、词典、翻译、多角色语音朗读、AI 阅读助手、书源找书等功能。支持 macOS、Windows 和 Linux。
 
 - **Tags:** `typescript` `web`
-- ⭐ 2036 · 🍴 134 · 📅 最后更新 2026-10-16 · 📦 [v3.8.14](https://github.com/ssnangua/ColorTxt/releases/tag/v3.8.14)
+- ⭐ 2043 · 🍴 134 · 📅 最后更新 2026-10-16 · 📦 [v3.8.14](https://github.com/ssnangua/ColorTxt/releases/tag/v3.8.14)
 
 #### [investment_data](https://github.com/chenditc/investment_data)
 > Scripts and doc for https://www.dolthub.com/repositories/chenditc/investment_data
@@ -884,14 +884,14 @@
 > Block ads and remove app limit for Xposed.
 
 - **Tags:** `kotlin`
-- ⭐ 1072 · 🍴 96 · 📅 最后更新 2026-11-26 · 📦 无 Release
+- ⭐ 1073 · 🍴 96 · 📅 最后更新 2026-11-26 · 📦 无 Release
 
 #### [lyricon](https://github.com/tomakino/lyricon)
 > 为 Android 系统扩展状态栏歌词显示功能的增强工具
 
 - **Topics:** `xposed` `xposed-module` `statusbar-lyric`
 - **Tags:** `kotlin`
-- ⭐ 861 · 🍴 65 · 📅 最后更新 2026-11-28 · 📦 [v1.0.50.nightly.20261128](https://github.com/tomakino/lyricon/releases/tag/v1.0.50.nightly.20261128)
+- ⭐ 864 · 🍴 65 · 📅 最后更新 2026-11-28 · 📦 [v1.0.50.nightly.20261128](https://github.com/tomakino/lyricon/releases/tag/v1.0.50.nightly.20261128)
 
 #### [Edge-Monitor](https://github.com/PrelinaMontelli/Edge-Monitor)
 > 一个监控并弄死异常Edge的程序
@@ -903,13 +903,13 @@
 > libxposed API
 
 - **Tags:** `java`
-- ⭐ 755 · 🍴 187 · 📅 最后更新 2026-11-03 · 📦 [102.0.0](https://github.com/libxposed/api/releases/tag/102.0.0)
+- ⭐ 756 · 🍴 188 · 📅 最后更新 2026-11-03 · 📦 [102.0.0](https://github.com/libxposed/api/releases/tag/102.0.0)
 
 #### [WinTune](https://github.com/tranht17/WinTune)
 > Windows系统优化与调整工具
 
 - **Tags:** `autohotkey`
-- ⭐ 712 · 🍴 32 · 📅 最后更新 2026-03-18 · 📦 [2.8.0](https://github.com/tranht17/WinTune/releases/tag/2.8.0)
+- ⭐ 711 · 🍴 32 · 📅 最后更新 2026-03-18 · 📦 [2.8.0](https://github.com/tranht17/WinTune/releases/tag/2.8.0)
 
 #### [WindowPet](https://github.com/SeakMengs/WindowPet)
 > Pet overlay app built with tauri and react that lets you have adorable companion such as pets, anime characters on your screen.
@@ -922,7 +922,7 @@
 > 高德/百度/腾讯地图去广告 LSPosed 模块（libxposed API 102）+ 高德首页/我的页/搜索页 UI 自定义；v1.1.0 新增：关闭搜索框热词轮播、摘除首页打车浮窗
 
 - **Tags:** `kotlin`
-- ⭐ 648 · 🍴 25 · 📅 最后更新 2026-11-25 · 📦 [v2.3.7](https://github.com/ldxm666/MapAdKiller/releases/tag/v2.3.7)
+- ⭐ 655 · 🍴 25 · 📅 最后更新 2026-11-25 · 📦 [v2.3.7](https://github.com/ldxm666/MapAdKiller/releases/tag/v2.3.7)
 
 #### [MeetSpot](https://github.com/calderbuild/MeetSpot)
 > End the "Where should we meet?" debate by instantly finding a spot that’s fair, convenient, and loved by everyone. An intelligent meeting point recommendation system.
@@ -941,7 +941,7 @@
 
 - **Topics:** `android` `free` `jetpack-compose` `kotlin` `material-design` `photo-cleaner` `photo-manager` `photo-organizer`
 - **Tags:** `kotlin`
-- ⭐ 368 · 🍴 16 · 📅 最后更新 2026-02-09 · 📦 [V3.3.3](https://github.com/Doryoku1223/TabulaV3/releases/tag/V3.3.3)
+- ⭐ 369 · 🍴 16 · 📅 最后更新 2026-02-09 · 📦 [V3.3.3](https://github.com/Doryoku1223/TabulaV3/releases/tag/V3.3.3)
 
 #### [ZhishengWeather](https://github.com/zhishengplus/ZhishengWeather)
 > 看天气，也看见天空。没有广告，不用登录，天空从晨曦变到夜色，出门前知道今天穿什么。
@@ -955,13 +955,13 @@
 
 - **Topics:** `lsposed-module` `xiaomi` `xposed-module` `rear-screen`
 - **Tags:** `kotlin`
-- ⭐ 203 · 🍴 18 · 📅 最后更新 2026-11-28 · 📦 [v2.0.0](https://github.com/killerprojecte/REAREye/releases/tag/v2.0.0)
+- ⭐ 203 · 🍴 18 · 📅 最后更新 2026-11-30 · 📦 [v2.0.0](https://github.com/killerprojecte/REAREye/releases/tag/v2.0.0)
 
 #### [legados](https://github.com/GEd520/legados)
 > 无描述
 
 - **Tags:** `kotlin`
-- ⭐ 96 · 🍴 4 · 📅 最后更新 2026-11-23 · 📦 [bata-3.26.112318](https://github.com/GEd520/legados/releases/tag/bata-3.26.112318)
+- ⭐ 97 · 🍴 4 · 📅 最后更新 2026-11-23 · 📦 [bata-3.26.112318](https://github.com/GEd520/legados/releases/tag/bata-3.26.112318)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#实用效率">⬆️ 返回分类</a>
@@ -978,83 +978,83 @@
 
 - **Topics:** `langchain` `openai` `autogen-extension` `autogen` `markdown` `microsoft-office` `pdf`
 - **Tags:** `python`
-- ⭐ 198893 · 🍴 15119 · 📅 最后更新 2026-11-07 · 📦 [v0.1.9](https://github.com/microsoft/markitdown/releases/tag/v0.1.9)
+- ⭐ 199043 · 🍴 15124 · 📅 最后更新 2026-11-07 · 📦 [v0.1.9](https://github.com/microsoft/markitdown/releases/tag/v0.1.9)
 
 #### [Penpot](https://github.com/penpot/penpot)
 > Penpot 是首个用于设计和代码协作的开源设计工具，支持创建设计、交互式原型和设计系统，开发者可获取现成代码，支持开放标准与插件系统，具备自托管能力，通过环境变量和标志进行配置，采用 MPL-2.0 许可证。
 
 - **Topics:** `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design`
 - **Tags:** `clojure`
-- ⭐ 62873 · 🍴 4489 · 📅 最后更新 2026-11-28 · 📦 [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
+- ⭐ 62926 · 🍴 4495 · 📅 最后更新 2026-11-29 · 📦 [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
 
 #### [OpenNotebook](https://github.com/lfnovo/open-notebook)
 > 一款开源的笔记应用，支持笔记的创建、编辑和管理，注重数据隐私和自定义功能。
 
 - **Topics:** `assistant` `learning` `note-taking` `notebook` `notes-app` `self-learning`
 - **Tags:** `typescript` `web`
-- ⭐ 42315 · 🍴 4855 · 📅 最后更新 2026-11-18 · 📦 [v1.15.1](https://github.com/lfnovo/open-notebook/releases/tag/v1.15.1)
+- ⭐ 42347 · 🍴 4860 · 📅 最后更新 2026-11-29 · 📦 [v1.16.0](https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0)
 
 #### [OpenScreen](https://github.com/siddharthvaddem/openscreen)
 > 推测是一款开源的屏幕共享或远程控制工具，方便用户进行远程协作等操作。（macOS）
 
 - **Topics:** `electron` `pixijs` `screen-recorder` `open-source` `screen-capture`
 - **Tags:** `devops` `typescript` `web`
-- ⭐ 40041 · 🍴 3259 · 📅 最后更新 2026-10-17 · 📦 [v1.5.0](https://github.com/siddharthvaddem/openscreen/releases/tag/v1.5.0)
+- ⭐ 40038 · 🍴 3258 · 📅 最后更新 2026-10-17 · 📦 [v1.5.0](https://github.com/siddharthvaddem/openscreen/releases/tag/v1.5.0)
 
 #### [OpenList](https://github.com/OpenListTeam/OpenList)
 > A new AList Fork to Anti Trust Crisis
 
 - **Topics:** `alist` `aliyunpan` `baidupan` `openlist`
 - **Tags:** `go`
-- ⭐ 25893 · 🍴 2504 · 📅 最后更新 2026-11-29 · 📦 [v4.2.10](https://github.com/OpenListTeam/OpenList/releases/tag/v4.2.10)
+- ⭐ 25923 · 🍴 2508 · 📅 最后更新 2026-11-30 · 📦 [v4.2.10](https://github.com/OpenListTeam/OpenList/releases/tag/v4.2.10)
 
 #### [BentoPDF](https://github.com/alam00000/bentopdf)
 > 推测是一款与PDF处理相关的工具，可能具备PDF转换、编辑等功能。
 
 - **Topics:** `jpgtopdf` `pdf` `pdf-converter` `pdf-generation` `pdf-viewer` `hacktoberfest` `javascript` `pdffiller` `privacy` `toolkit` `typescript` `adobe-acrobat` `pdf-editor` `pdf-viewer-component` `pdfjs` `self-hosted` `pdf-tools` `docker` `pdf-ocr` `self-hosting`
 - **Tags:** `devops` `javascript` `web`
-- ⭐ 16531 · 🍴 1487 · 📅 最后更新 2026-11-26 · 📦 [v2.8.12](https://github.com/alam00000/bentopdf/releases/tag/v2.8.12)
+- ⭐ 16546 · 🍴 1489 · 📅 最后更新 2026-11-30 · 📦 [v2.8.12](https://github.com/alam00000/bentopdf/releases/tag/v2.8.12)
 
 #### [幻灯片工具](https://github.com/Anionex/banana-slides)
 > 幻灯片制作或优化相关工具
 
 - **Topics:** `ai-ppt-maker` `ai-slide-builder` `ai-slides` `llm` `nanobananapro` `slides` `text2image` `ppt` `ppt-generator` `editable-pptx`
 - **Tags:** `ml` `nlp` `python`
-- ⭐ 16106 · 🍴 1803 · 📅 最后更新 2026-11-25 · 📦 [v0.4.0](https://github.com/Anionex/banana-slides/releases/tag/v0.4.0)
+- ⭐ 16108 · 🍴 1801 · 📅 最后更新 2026-11-25 · 📦 [v0.4.0](https://github.com/Anionex/banana-slides/releases/tag/v0.4.0)
 
 #### [Notepad--](https://github.com/cxasm/notepad--)
 > 轻量级代码编辑器，支持多语言高亮
 
 - **Tags:** `c++`
-- ⭐ 10733 · 🍴 417 · 📅 最后更新 2026-11-02 · 📦 [notepad-v3.9.2](https://github.com/cxasm/notepad--/releases/tag/notepad-v3.9.2)
+- ⭐ 10737 · 🍴 417 · 📅 最后更新 2026-11-02 · 📦 [notepad-v3.9.2](https://github.com/cxasm/notepad--/releases/tag/notepad-v3.9.2)
 
 #### [MiaoYan](https://github.com/tw93/MiaoYan)
 > 一款简洁的Markdown编辑器，专注于提供流畅的写作体验，支持多种格式导出。（macOS专属））
 
 - **Topics:** `swift` `markdown-editor` `macos` `notes-app` `markdown` `local-first` `editor` `ios` `ipad` `latex` `mermaid` `obsidian-alternative` `typora-alternative`
 - **Tags:** `swift`
-- ⭐ 8852 · 🍴 534 · 📅 最后更新 2026-11-27 · 📦 [V4.12.0](https://github.com/tw93/MiaoYan/releases/tag/V4.12.0)
+- ⭐ 8856 · 🍴 534 · 📅 最后更新 2026-11-30 · 📦 [V4.12.0](https://github.com/tw93/MiaoYan/releases/tag/V4.12.0)
 
 #### [Zotero笔记增强](https://github.com/windingwind/zotero-better-notes)
 > Zotero文献管理软件的笔记增强插件
 
 - **Topics:** `knowledge` `markdown` `mindmap` `note` `notes` `plugin` `zotero` `zotero-addon` `zotero-plugin` `addon` `obsidian` `obsidian-md`
 - **Tags:** `typescript` `web`
-- ⭐ 8489 · 🍴 274 · 📅 最后更新 2026-11-27 · 📦 [v3.3.5](https://github.com/windingwind/zotero-better-notes/releases/tag/v3.3.5)
+- ⭐ 8491 · 🍴 274 · 📅 最后更新 2026-11-27 · 📦 [v3.3.5](https://github.com/windingwind/zotero-better-notes/releases/tag/v3.3.5)
 
 #### [Eco粘贴工具](https://github.com/EcoPasteHub/EcoPaste)
 > 粘贴板增强工具
 
 - **Topics:** `macos` `tauri` `windows` `clipboard` `rust` `cross-platform` `linux` `clipboard-manager` `application` `desktop-app` `desktop-application` `tauri-app`
 - **Tags:** `cli` `rust`
-- ⭐ 7626 · 🍴 417 · 📅 最后更新 2026-11-27 · 📦 [v1.1.0](https://github.com/EcoPasteHub/EcoPaste/releases/tag/v1.1.0)
+- ⭐ 7631 · 🍴 417 · 📅 最后更新 2026-11-30 · 📦 [v1.1.0](https://github.com/EcoPasteHub/EcoPaste/releases/tag/v1.1.0)
 
 #### [Argos 翻译助手](https://github.com/argosopentech/argos-translate)
 > Open-source offline translation library written in Python
 
 - **Topics:** `python` `machine-translation` `transformers` `translation` `language-models` `linux` `nlp` `open-source`
 - **Tags:** `nlp` `python`
-- ⭐ 6698 · 🍴 512 · 📅 最后更新 2026-11-28 · 📦 [v1.4.0](https://github.com/argosopentech/argos-translate/releases/tag/v1.4.0)
+- ⭐ 6701 · 🍴 512 · 📅 最后更新 2026-11-28 · 📦 [v1.4.0](https://github.com/argosopentech/argos-translate/releases/tag/v1.4.0)
 
 #### [Typora LaTeX主题](https://github.com/Keldos-Li/typora-latex-theme)
 > 为Typora优化的LaTeX排版主题
@@ -1068,20 +1068,20 @@
 
 - **Topics:** `ai` `chatgpt` `deepseek` `excel` `markdown` `productivity` `word` `wps` `clipboard` `latex` `pandoc` `python` `converter`
 - **Tags:** `cli` `nlp` `python`
-- ⭐ 5463 · 🍴 321 · 📅 最后更新 2026-11-12 · 📦 [v0.1.7.4](https://github.com/RICHQAQ/PasteMD/releases/tag/v0.1.7.4)
+- ⭐ 5464 · 🍴 321 · 📅 最后更新 2026-11-12 · 📦 [v0.1.7.4](https://github.com/RICHQAQ/PasteMD/releases/tag/v0.1.7.4)
 
 #### [文件传输 GO](https://github.com/MatrixSeven/file-transfer-go)
 > Go/React开发的端到端webrtc的文件传输/文字传输/桌面共享，安全，隐私，数据不经过服务器。
 
 - **Tags:** `typescript` `web`
-- ⭐ 5217 · 🍴 655 · 📅 最后更新 2026-06-08 · 📦 [v1.1.0](https://github.com/MatrixSeven/file-transfer-go/releases/tag/v1.1.0)
+- ⭐ 5218 · 🍴 655 · 📅 最后更新 2026-06-08 · 📦 [v1.1.0](https://github.com/MatrixSeven/file-transfer-go/releases/tag/v1.1.0)
 
 #### [Sakurairo](https://github.com/mirai-mamori/Sakurairo)
 > 一款美观的WordPress主题，具有丰富的自定义选项和良好的兼容性。
 
 - **Topics:** `wordpress` `theme` `wordpress-theme` `sakura` `colorful` `color-scheme` `i18n` `ai-assisted` `feature-rich` `user-friendly` `ai-assisted-reading` `well-rounded`
 - **Tags:** `php`
-- ⭐ 4081 · 🍴 428 · 📅 最后更新 2026-09-26 · 📦 [3.0.10](https://github.com/mirai-mamori/Sakurairo/releases/tag/3.0.10)
+- ⭐ 4083 · 🍴 428 · 📅 最后更新 2026-09-26 · 📦 [3.0.10](https://github.com/mirai-mamori/Sakurairo/releases/tag/3.0.10)
 
 #### [OpenListAPP](https://github.com/OpenListApp/OpenListApp)
 > 一个AList、OpenList跨平台客户端
@@ -1095,7 +1095,7 @@
 
 - **Topics:** `css` `typora-theme` `markdown` `onelight` `themes`
 - **Tags:** `css`
-- ⭐ 265 · 🍴 15 · 📅 最后更新 2026-11-26 · 📦 [v1.12.4](https://github.com/caolib/typora-onelight-theme/releases/tag/v1.12.4)
+- ⭐ 264 · 🍴 15 · 📅 最后更新 2026-11-26 · 📦 [v1.12.4](https://github.com/caolib/typora-onelight-theme/releases/tag/v1.12.4)
 
 #### [Typora LaTeX主题字体](https://github.com/Keldos-Li/typora-latex-theme-fonts)
 > 为Typora优化的LaTeX排版主题的字体
@@ -1117,40 +1117,40 @@
 
 - **Topics:** `dns` `adblock` `privacy` `golang` `adguard` `open-source` `dns-over-https` `dns-over-tls` `dns-over-quic` `dnscrypt`
 - **Tags:** `typescript` `web`
-- ⭐ 38926 · 🍴 2643 · 📅 最后更新 2026-11-27 · 📦 [v1.0.0](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.0)
+- ⭐ 38960 · 🍴 2644 · 📅 最后更新 2026-11-27 · 📦 [v1.0.0](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.0)
 
 #### [interview_internal_reference](https://github.com/0voice/interview_internal_reference)
 > 2025年最新总结，阿里，腾讯，百度，美团，头条等技术面试题目，以及答案，专家出题人分析汇总。
 
 - **Topics:** `network` `redis` `storage` `cpu` `high-performance` `interview` `mongodb` `mysql` `nginx` `zookeeper`
 - **Tags:** `python`
-- ⭐ 37243 · 🍴 9280 · 📅 最后更新 2025-10-22 · 📦 无 Release
+- ⭐ 37242 · 🍴 9279 · 📅 最后更新 2025-10-22 · 📦 无 Release
 
 #### [NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoBoxForAndroid)
 > NekoBox for Android / sing-box / universal proxy toolchain for Android
 
 - **Topics:** `android` `gfw` `proxy` `shadowsocks` `sing-box` `trojan` `vmess` `vpn`
 - **Tags:** `kotlin`
-- ⭐ 23644 · 🍴 1991 · 📅 最后更新 2026-02-09 · 📦 [1.4.2](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/tag/1.4.2)
+- ⭐ 23658 · 🍴 1993 · 📅 最后更新 2026-02-09 · 📦 [1.4.2](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/tag/1.4.2)
 
 #### [WiFiAnalyzer](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer)
 > Android application to analyze Wi-Fi signals.
 
 - **Topics:** `wifi-analyzer` `wifi-network` `gplv3` `android`
 - **Tags:** `kotlin`
-- ⭐ 5141 · 🍴 773 · 📅 最后更新 2026-11-08 · 📦 [V3.3.1-F-DROID](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/releases/tag/V3.3.1-F-DROID)
+- ⭐ 5143 · 🍴 773 · 📅 最后更新 2026-11-08 · 📦 [V3.3.1-F-DROID](https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer/releases/tag/V3.3.1-F-DROID)
 
 #### [TEESimulator-RS](https://github.com/Enginex0/TEESimulator-RS)
 > Software simulation for Android hardware-backed key pairs with key attestation \| https://t.me/superpowers9
 
 - **Tags:** `kotlin`
-- ⭐ 2090 · 🍴 103 · 📅 最后更新 2026-07-11 · 📦 [v6.0.1-282](https://github.com/Enginex0/TEESimulator-RS/releases/tag/v6.0.1-282)
+- ⭐ 2093 · 🍴 103 · 📅 最后更新 2026-07-11 · 📦 [v6.0.1-282](https://github.com/Enginex0/TEESimulator-RS/releases/tag/v6.0.1-282)
 
 #### [Mineradio](https://github.com/oirge/Mineradio)
 > 基于 Mineradio和Folia 二次修改的本地音乐播放器：纯本地播放，支持多格式音频、内嵌与外置歌词、本地封面、迷你播放器和桌面歌词。Mineradio 原项目: https://github.com/XxHuberrr/Mineradio \| Folia 原项目: https://github.com/chthollyphile/folia-major
 
 - **Tags:** `typescript` `web`
-- ⭐ 381 · 🍴 22 · 📅 最后更新 2026-11-27 · 📦 [v2.8.2](https://github.com/oirge/Mineradio/releases/tag/v2.8.2)
+- ⭐ 382 · 🍴 22 · 📅 最后更新 2026-11-30 · 📦 [v2.8.3](https://github.com/oirge/Mineradio/releases/tag/v2.8.3)
 
 #### [FireflyVPN](https://github.com/Iskongkongyo/FireflyVPN)
 > 流萤加速器是一款基于 sing-box 核心，支持多种代理协议和智能分流的 Android VPN 客户端
@@ -1174,28 +1174,28 @@
 
 - **Topics:** `motrix` `aria2` `macos` `windows` `linux` `magnet` `electron` `bt` `mac` `download` `torrent`
 - **Tags:** `typescript` `web`
-- ⭐ 58938 · 🍴 5189 · 📅 最后更新 2026-11-28 · 📦 [v2.4.8](https://github.com/agalwood/Motrix/releases/tag/v2.4.8)
+- ⭐ 58978 · 🍴 5189 · 📅 最后更新 2026-11-28 · 📦 [v2.4.8](https://github.com/agalwood/Motrix/releases/tag/v2.4.8)
 
 #### [Seal下载器](https://github.com/JunkFood02/Seal)
 > 多平台下载工具
 
 - **Topics:** `android` `jetpack-compose` `youtube-dl` `material-design` `f-droid` `kotlin` `youtube-downloader` `yt-dlp`
 - **Tags:** `kotlin`
-- ⭐ 31140 · 🍴 1604 · 📅 最后更新 2026-11-25 · 📦 [v1.13.1](https://github.com/JunkFood02/Seal/releases/tag/v1.13.1)
+- ⭐ 31173 · 🍴 1607 · 📅 最后更新 2026-11-25 · 📦 [v1.13.1](https://github.com/JunkFood02/Seal/releases/tag/v1.13.1)
 
 #### [Gopeed下载器](https://github.com/GopeedLab/gopeed)
 > 高性能多协议下载工具
 
 - **Topics:** `bittorrent` `downloader` `flutter` `torrent` `http` `https` `golang` `android` `cross-platform` `ios` `macos` `ubuntu` `windows` `magnet` `download-manger` `downloadmanager` `ed2k` `ftp` `hls-downloader` `m3u8-downloader`
 - **Tags:** `go`
-- ⭐ 28141 · 🍴 1838 · 📅 最后更新 2026-11-28 · 📦 [v2.0.0](https://github.com/GopeedLab/gopeed/releases/tag/v2.0.0)
+- ⭐ 28204 · 🍴 1843 · 📅 最后更新 2026-11-30 · 📦 [v2.0.0](https://github.com/GopeedLab/gopeed/releases/tag/v2.0.0)
 
 #### [资源下载器](https://github.com/putyy/res-downloader)
 > 各类资源下载工具
 
 - **Topics:** `wechat-video` `wechat` `douyin` `kuaishou` `res-downloader` `xiaohongshu`
 - **Tags:** `go`
-- ⭐ 21631 · 🍴 2649 · 📅 最后更新 2026-11-23 · 📦 [3.1.3](https://github.com/putyy/res-downloader/releases/tag/3.1.3)
+- ⭐ 21651 · 🍴 2649 · 📅 最后更新 2026-11-23 · 📦 [3.1.3](https://github.com/putyy/res-downloader/releases/tag/3.1.3)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#实用效率">⬆️ 返回分类</a>
@@ -1212,21 +1212,21 @@
 
 - **Topics:** `openai` `ai` `llm` `ai-agent` `deepseek` `mcp` `skills` `claude` `openclaw` `chatgpt-on-wechat` `harness` `ai-agents` `claude-code` `codex` `cowagent` `multi-agent` `personal-agent`
 - **Tags:** `ml` `nlp` `python`
-- ⭐ 48126 · 🍴 10453 · 📅 最后更新 2026-11-29 · 📦 [2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0)
+- ⭐ 48143 · 🍴 10454 · 📅 最后更新 2026-11-30 · 📦 [2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0)
 
 #### [dsh-ops](https://github.com/T-Auto/dsh-ops)
 > A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时
 
 - **Topics:** `dsh` `dsh-plugin` `dsh-plugins`
 - **Tags:** `javascript` `web`
-- ⭐ 6062 · 🍴 222 · 📅 最后更新 2026-11-28 · 📦 [v0.5.7](https://github.com/T-Auto/dsh-ops/releases/tag/v0.5.7)
+- ⭐ 6083 · 🍴 223 · 📅 最后更新 2026-11-28 · 📦 [v0.5.7](https://github.com/T-Auto/dsh-ops/releases/tag/v0.5.7)
 
 #### [FreeTodo](https://github.com/FreeU-group/FreeTodo)
 > Auto-Manage Your Personal Task Context with AI.
 
 - **Topics:** `agentic-ai` `context-engineering` `lifelog` `todolist`
 - **Tags:** `typescript` `web`
-- ⭐ 2503 · 🍴 178 · 📅 最后更新 2026-05-12 · 📦 [0.1.2](https://github.com/FreeU-group/FreeTodo/releases/tag/0.1.2)
+- ⭐ 2502 · 🍴 178 · 📅 最后更新 2026-05-12 · 📦 [0.1.2](https://github.com/FreeU-group/FreeTodo/releases/tag/0.1.2)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#实用效率">⬆️ 返回分类</a>
@@ -1243,7 +1243,7 @@
 
 - **Topics:** `scrcpy` `linux` `macos` `recording` `windows` `genymobile` `gnirehtet` `android` `scrcpy-gui` `screenshots` `hacktoberfest` `scrcpy-engine` `gui` `screensharing` `mirroring` `hacktoberfest2026` `mapping` `hacktoberfest2027`
 - **Tags:** `javascript` `web`
-- ⭐ 12503 · 🍴 882 · 📅 最后更新 2026-10-26 · 📦 [v3.3.1](https://github.com/viarotel-org/escrcpy/releases/tag/v3.3.1)
+- ⭐ 12517 · 🍴 882 · 📅 最后更新 2026-10-26 · 📦 [v3.3.1](https://github.com/viarotel-org/escrcpy/releases/tag/v3.3.1)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#实用效率">⬆️ 返回分类</a>
@@ -1263,90 +1263,90 @@
 
 - **Topics:** `cordis` `dsh` `dsh-plugin` `ai-agents`
 - **Tags:** `typescript` `web`
-- ⭐ 288516 · 🍴 36052 · 📅 最后更新 2026-11-28 · 📦 无 Release
+- ⭐ 288961 · 🍴 36146 · 📅 最后更新 2026-11-28 · 📦 无 Release
 
 #### [FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)
 > Free domain registration and practical DNS learning resources for everyone.
 
 - **Topics:** `domain` `domain-platform` `domains` `free` `freedomain` `domainname` `digitalplat` `dns` `documentation` `domain-registration` `education` `free-domain` `internet-infrastructure` `nameserver` `dns-tutorial`
 - **Tags:** `markdown`
-- ⭐ 209528 · 🍴 4711 · 📅 最后更新 2026-08-12 · 📦 无 Release
+- ⭐ 209628 · 🍴 4711 · 📅 最后更新 2026-08-12 · 📦 无 Release
 
 #### [iptv](https://github.com/iptv-org/iptv)
 > Collection of publicly available IPTV channels from all over the world
 
 - **Topics:** `iptv` `m3u` `playlist` `tv` `streams`
 - **Tags:** `typescript` `web`
-- ⭐ 144897 · 🍴 8648 · 📅 最后更新 2026-11-29 · 📦 无 Release
+- ⭐ 144943 · 🍴 8657 · 📅 最后更新 2026-11-30 · 📦 无 Release
 
 #### [freellmapi](https://github.com/tashfeenahmed/freellmapi)
 > 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
 
 - **Tags:** `ml` `typescript` `web`
-- ⭐ 59869 · 🍴 8677 · 📅 最后更新 2026-11-29 · 📦 [v0.16.54](https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.54)
+- ⭐ 60335 · 🍴 8764 · 📅 最后更新 2026-11-29 · 📦 [v0.16.55](https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.55)
 
 #### [edgetunnel](https://github.com/cmliu/edgetunnel)
 > edgetunnel2 VLESS/Trojan/SS 多功能面板
 
 - **Topics:** `vless` `vless-ws-tls` `shadowsocks` `shadowsocks-ws-tls` `trojan`
 - **Tags:** `javascript` `ml` `web`
-- ⭐ 50138 · 🍴 39320 · 📅 最后更新 2026-11-26 · 📦 无 Release
+- ⭐ 50182 · 🍴 39330 · 📅 最后更新 2026-11-26 · 📦 无 Release
 
 #### [WeKnora](https://github.com/Tencent/WeKnora)
 > Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 
 - **Topics:** `agent` `agentic` `ai` `golang` `llm` `ollama` `rag` `chatbot` `generative-ai` `embeddings` `knowledge-base` `openai` `question-answering` `reranking` `vector-search` `evaluation` `multi-tenant` `semantic-search` `wiki` `dsh-plugin`
 - **Tags:** `automation` `go` `ml`
-- ⭐ 38430 · 🍴 5408 · 📅 最后更新 2026-11-27 · 📦 [v0.9.1](https://github.com/Tencent/WeKnora/releases/tag/v0.9.1)
+- ⭐ 38480 · 🍴 5423 · 📅 最后更新 2026-11-30 · 📦 [v0.9.1](https://github.com/Tencent/WeKnora/releases/tag/v0.9.1)
 
 #### [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
 > Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
 
 - **Topics:** `ai` `diagrams` `architecture-diagram` `claude-code` `diagram-generator` `draw-io` `drawio` `electron` `flowchart` `llm` `mcp` `mcp-server` `nextjs` `gemini-cli-extension` `deepseek-harness` `dsh-plugin`
 - **Tags:** `cli` `ml` `typescript` `web`
-- ⭐ 37229 · 🍴 3845 · 📅 最后更新 2026-11-28 · 📦 [v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2)
+- ⭐ 37254 · 🍴 3846 · 📅 最后更新 2026-11-30 · 📦 [v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2)
 
 #### [gitingest](https://github.com/coderamp-labs/gitingest)
 > Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase 
 
 - **Topics:** `ai` `code` `ingestion` `developer-tool`
 - **Tags:** `python`
-- ⭐ 16196 · 🍴 1219 · 📅 最后更新 2026-11-28 · 📦 [v0.3.1](https://github.com/coderamp-labs/gitingest/releases/tag/v0.3.1)
+- ⭐ 16206 · 🍴 1220 · 📅 最后更新 2026-11-28 · 📦 [v0.3.1](https://github.com/coderamp-labs/gitingest/releases/tag/v0.3.1)
 
 #### [GKD_subscription](https://github.com/AIsouler/GKD_subscription)
 > GKD 第三方订阅规则
 
 - **Topics:** `gkd` `gkd-subscription` `typescript`
 - **Tags:** `typescript` `web`
-- ⭐ 12187 · 🍴 518 · 📅 最后更新 2026-11-10 · 📦 [v406](https://github.com/AIsouler/GKD_subscription/releases/tag/v406)
+- ⭐ 12188 · 🍴 517 · 📅 最后更新 2026-11-10 · 📦 [v406](https://github.com/AIsouler/GKD_subscription/releases/tag/v406)
 
 #### [mlcourse.ai](https://github.com/Yorko/mlcourse.ai)
 > Open Machine Learning Course
 
 - **Topics:** `machine-learning` `data-analysis` `data-science` `pandas` `algorithms` `numpy` `scipy` `matplotlib` `seaborn` `plotly` `scikit-learn` `kaggle-inclass` `vowpal-wabbit` `python` `ipynb` `docker` `math`
 - **Tags:** `devops` `ml` `python`
-- ⭐ 10816 · 🍴 5665 · 📅 最后更新 2026-09-03 · 📦 [v1.0.0](https://github.com/Yorko/mlcourse.ai/releases/tag/v1.0.0)
+- ⭐ 10817 · 🍴 5664 · 📅 最后更新 2026-09-03 · 📦 [v1.0.0](https://github.com/Yorko/mlcourse.ai/releases/tag/v1.0.0)
 
 #### [defuddle](https://github.com/kepano/defuddle)
 > Get the main content of any page as Markdown.
 
 - **Topics:** `defuddle` `cli` `html` `markdown` `md` `readability` `obsidian`
 - **Tags:** `cli` `ml` `typescript` `web`
-- ⭐ 10221 · 🍴 491 · 📅 最后更新 2026-11-21 · 📦 [0.19.13](https://github.com/kepano/defuddle/releases/tag/0.19.13)
+- ⭐ 10234 · 🍴 492 · 📅 最后更新 2026-11-21 · 📦 [0.19.13](https://github.com/kepano/defuddle/releases/tag/0.19.13)
 
 #### [ChatLab](https://github.com/ChatLab/ChatLab)
 > Local-first chat history analyzer with AI. \| 本地优先的 AI 聊天记录分析工具
 
 - **Topics:** `chat-history` `data-visualization` `data-analysis` `ai-agent` `chat-analyzer` `harness`
 - **Tags:** `typescript` `web`
-- ⭐ 7700 · 🍴 1551 · 📅 最后更新 2026-11-28 · 📦 [v0.37.8](https://github.com/ChatLab/ChatLab/releases/tag/v0.37.8)
+- ⭐ 7704 · 🍴 1552 · 📅 最后更新 2026-11-28 · 📦 [v0.37.8](https://github.com/ChatLab/ChatLab/releases/tag/v0.37.8)
 
 #### [awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis)
 > 134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.
 
 - **Topics:** `freellm` `freellmapi` `free-llm-api` `free-llm-resources` `free-models` `free-llm-models`
 - **Tags:** `cli` `ml`
-- ⭐ 6229 · 🍴 974 · 📅 最后更新 2026-11-28 · 📦 无 Release
+- ⭐ 6280 · 🍴 983 · 📅 最后更新 2026-11-29 · 📦 无 Release
 
 #### [uBlockOrigin-HUGE-AI-Blocklist](https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist)
 > A huge blocklist of manually curated sites that contain AI generated imagery for uBlock Origin & uBlacklist.
@@ -1363,14 +1363,14 @@
 > 无描述
 
 - **Tags:** `python`
-- ⭐ 2643 · 🍴 126 · 📅 最后更新 2026-07-05 · 📦 [v1.10](https://github.com/TransWithAI/Faster-Whisper-TransWithAI-ChickenRice/releases/tag/v1.10)
+- ⭐ 2646 · 🍴 127 · 📅 最后更新 2026-07-05 · 📦 [v1.10](https://github.com/TransWithAI/Faster-Whisper-TransWithAI-ChickenRice/releases/tag/v1.10)
 
 #### [Tianshu-harness](https://github.com/huiliyi37/Tianshu-harness)
 > 天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说"应该修好了"。为此它在模型与真实世界之间建立一层认知执行环境（CVM），把目标、状态、证据、资源、权限与终止条件从对话历史中外部化，由运行时持续管理。同时对deepseek v4极度优化。
 
 - **Topics:** `ai-agent` `coding-agent` `context-management` `deepseek` `tui` `harness` `harness-engineering` `cli` `tianshu` `tianshu-harness` `agent-harness` `loop-engineering` `personal-ai-assistant` `super-agent` `gui`
 - **Tags:** `cli` `typescript` `web`
-- ⭐ 1370 · 🍴 97 · 📅 最后更新 2026-11-26 · 📦 [v4.1.54](https://github.com/huiliyi37/Tianshu-harness/releases/tag/v4.1.54)
+- ⭐ 1371 · 🍴 97 · 📅 最后更新 2026-11-26 · 📦 [v4.1.54](https://github.com/huiliyi37/Tianshu-harness/releases/tag/v4.1.54)
 
 #### [desktopPet](https://github.com/Adrianotiger/desktopPet)
 > Remembering the lovely eSheep (stray sheep) from 1995 - 
@@ -1397,7 +1397,7 @@
 > Native high-speed film and television streaming client supported by CatPaw/TVBOX protocol.
 
 - **Tags:** `cli`
-- ⭐ 592 · 🍴 63 · 📅 最后更新 2026-11-24 · 📦 [v4.8.0](https://github.com/Ainanya21/AinanPlayer/releases/tag/v4.8.0)
+- ⭐ 594 · 🍴 63 · 📅 最后更新 2026-11-24 · 📦 [v4.8.0](https://github.com/Ainanya21/AinanPlayer/releases/tag/v4.8.0)
 
 #### [ZcChat](https://github.com/Zao-chen/ZcChat)
 > 一个模仿Galgame效果的AI桌宠 \| An AI desktop pet that mimics the effects of a Galgame
@@ -1417,7 +1417,7 @@
 
 - **Topics:** `agentic-browser` `browser-automation` `browser-extension` `browser-use` `browser-assistant` `ai-browser` `chrome-devtools-protocol` `comet` `dia` `manus` `perplexity` `agent-builder` `agentic-workflow` `workflow-use` `browser-workflow`
 - **Tags:** `automation` `python`
-- ⭐ 485 · 🍴 56 · 📅 最后更新 2026-02-14 · 📦 [0.5.18](https://github.com/vibesurf-ai/VibeSurf/releases/tag/0.5.18)
+- ⭐ 485 · 🍴 57 · 📅 最后更新 2026-02-14 · 📦 [0.5.18](https://github.com/vibesurf-ai/VibeSurf/releases/tag/0.5.18)
 
 #### [pyCatAI-pet](https://github.com/R37r0-Gh057/pyCatAI-pet)
 > A Windows based AI powered desktop pet written in python.
@@ -1441,55 +1441,55 @@
 
 - **Topics:** `aliyun-drive` `baidu` `baidu-netdisk` `quark-netdisk` `tianyi-netdisk` `xunlei-netdisk` `yidong-netdisk` `tampermonkey` `tampermonkey-script` `tampermonkey-userscript` `userscript` `baidunetdisk` `baiduyun` `123pan` `uc-netdisk` `motrix` `aria2` `aliyunpan` `baidupan` `guangya-netdisk`
 - **Tags:** `javascript` `web`
-- ⭐ 41708 · 🍴 2992 · 📅 最后更新 2026-11-28 · 📦 [v1.1.3](https://github.com/hmjz100/LinkSwift/releases/tag/v1.1.3)
+- ⭐ 41812 · 🍴 2998 · 📅 最后更新 2026-11-28 · 📦 [v1.1.3](https://github.com/hmjz100/LinkSwift/releases/tag/v1.1.3)
 
 #### [猫抓](https://github.com/xifangczy/cat-catch)
 > 浏览器插件，用于提取、分析和下载网页元素
 
 - **Topics:** `chrome` `chrome-extension` `firefox` `javascript` `jquery` `video-downloader` `firefox-extension` `m3u8-downloader`
 - **Tags:** `javascript` `web`
-- ⭐ 23269 · 🍴 2017 · 📅 最后更新 2026-11-20 · 📦 [2.7.4](https://github.com/xifangczy/cat-catch/releases/tag/2.7.4)
+- ⭐ 23288 · 🍴 2019 · 📅 最后更新 2026-11-20 · 📦 [2.7.4](https://github.com/xifangczy/cat-catch/releases/tag/2.7.4)
 
 #### [Q机器人](https://github.com/UFund-Me/Qbot)
 > AI 自动量化交易机器人
 
 - **Topics:** `funds` `machine-learning` `pytrade` `quantitative-finance` `quantitative-trading` `quantization` `strategies` `trademarks` `quant-trade` `quant-trader` `bitcoin` `blockchain` `deep-learning` `fintech` `qlib` `trade-bot` `backtest`
 - **Tags:** `automation` `jupyter notebook`
-- ⭐ 18882 · 🍴 2627 · 📅 最后更新 2026-03-11 · 📦 [qbot-pro_v1.2.1](https://github.com/UFund-Me/Qbot/releases/tag/qbot-pro_v1.2.1)
+- ⭐ 18884 · 🍴 2629 · 📅 最后更新 2026-03-11 · 📦 [qbot-pro_v1.2.1](https://github.com/UFund-Me/Qbot/releases/tag/qbot-pro_v1.2.1)
 
 #### [XIU2的用户脚本集](https://github.com/XIU2/UserScript)
 > 多个平台的增强脚本（去广告、功能扩展等）
 
 - **Topics:** `userscript` `steam` `github` `release` `tampermonkey`
 - **Tags:** `javascript` `web`
-- ⭐ 10244 · 🍴 711 · 📅 最后更新 2026-09-07 · 📦 无 Release
+- ⭐ 10251 · 🍴 712 · 📅 最后更新 2026-09-07 · 📦 无 Release
 
 #### [招聘信息爬取工具](https://github.com/loks666/get_jobs)
 > 自动抓取招聘网站职位信息的脚本
 
 - **Topics:** `ai` `getjob` `job-application` `job-search` `jobs` `nextjs` `resume-builder` `send-resume` `spring-boot` `ai-agent` `ai-agents` `ai-analysis`
 - **Tags:** `java`
-- ⭐ 9943 · 🍴 1128 · 📅 最后更新 2026-11-12 · 📦 [v2.0.1](https://github.com/loks666/get_jobs/releases/tag/v2.0.1)
+- ⭐ 9951 · 🍴 1130 · 📅 最后更新 2026-11-12 · 📦 [v2.0.1](https://github.com/loks666/get_jobs/releases/tag/v2.0.1)
 
 #### [小红书爬虫](https://github.com/cv-cat/Spider_XHS)
 > 小红书内容爬取与分析工具
 
 - **Tags:** `python`
-- ⭐ 8622 · 🍴 1475 · 📅 最后更新 2026-10-22 · 📦 [v5.0.0](https://github.com/cv-cat/Spider_XHS/releases/tag/v5.0.0)
+- ⭐ 8627 · 🍴 1475 · 📅 最后更新 2026-10-22 · 📦 [v5.0.0](https://github.com/cv-cat/Spider_XHS/releases/tag/v5.0.0)
 
 #### [脚本猫](https://github.com/scriptscat/scriptcat)
 > 中国版的油猴
 
 - **Topics:** `userscript` `chrome-extension` `greasemonkey-userscript` `webextension` `scriptcat`
 - **Tags:** `typescript` `web`
-- ⭐ 5983 · 🍴 416 · 📅 最后更新 2026-11-20 · 📦 [v1.5.2](https://github.com/scriptscat/scriptcat/releases/tag/v1.5.2)
+- ⭐ 5994 · 🍴 416 · 📅 最后更新 2026-11-20 · 📦 [v1.5.2](https://github.com/scriptscat/scriptcat/releases/tag/v1.5.2)
 
 #### [CSDN优化脚本](https://github.com/adlered/CSDNGreener)
 > 优化CSDN阅读体验的脚本
 
 - **Topics:** `userscript` `tampermonkey` `csdn`
 - **Tags:** `javascript` `web`
-- ⭐ 4286 · 🍴 160 · 📅 最后更新 2026-10-03 · 📦 无 Release
+- ⭐ 4287 · 🍴 160 · 📅 最后更新 2026-10-03 · 📦 无 Release
 
 #### [个人用户脚本集](https://github.com/Cinvin/myuserscripts)
 > 自定义浏览器用户脚本集合
@@ -1512,21 +1512,21 @@
 > 收集一些Loon、Surge、QuantumultX、ShadowRocket、Egern的配置与去广告规则。
 
 - **Tags:** `vim snippet`
-- ⭐ 6061 · 🍴 338 · 📅 最后更新 2026-11-28 · 📦 无 Release
+- ⭐ 6068 · 🍴 338 · 📅 最后更新 2026-11-28 · 📦 无 Release
 
 #### [subscription](https://github.com/gkd-kit/subscription)
 > GKD 默认订阅规则
 
 - **Topics:** `android` `nodejs` `typescript`
 - **Tags:** `typescript` `web`
-- ⭐ 2932 · 🍴 388 · 📅 最后更新 2024-05-12 · 📦 [v1.185.0](https://github.com/gkd-kit/subscription/releases/tag/v1.185.0)
+- ⭐ 2931 · 🍴 388 · 📅 最后更新 2024-05-12 · 📦 [v1.185.0](https://github.com/gkd-kit/subscription/releases/tag/v1.185.0)
 
 #### [123panYouthMember](https://github.com/hmjz100/123panYouthMember)
 > 123 云盘会员青春版 - 模拟 123 云盘会员，还支持隐藏广告、使用视频倍速、修改头像、修改用户名、修改等级等功能；123云盘辅助增强脚本 - “解锁”123云盘
 
 - **Topics:** `123pan` `netdisk` `tampermonkey-script` `tampermonkey-userscript` `userscript`
 - **Tags:** `javascript` `web`
-- ⭐ 1121 · 🍴 50 · 📅 最后更新 2025-12-02 · 📦 无 Release
+- ⭐ 1122 · 🍴 50 · 📅 最后更新 2025-12-02 · 📦 无 Release
 
 #### [RinneMobile](https://github.com/Weiss-UltimateSavior/RinneMobile)
 > 一款面向 Android 平台的 Galgame / 视觉小说管理与启动工具，集成主流游戏引擎支持，适用于管理游玩本地游戏、安卓应用、游戏入口、外部程序快捷方式及游玩记录。
@@ -1550,14 +1550,14 @@
 
 - **Topics:** `conversion` `ffmpeg` `wasm` `svelte` `sveltekit` `imagemagick` `magick` `pandoc`
 - **Tags:** `typescript` `web`
-- ⭐ 16368 · 🍴 871 · 📅 最后更新 2026-11-27 · 📦 无 Release
+- ⭐ 16374 · 🍴 870 · 📅 最后更新 2026-11-27 · 📦 无 Release
 
 #### [PPT智能助手](https://github.com/icip-cas/PPTAgent)
 > AI驱动的PPT生成与编辑工具
 
 - **Topics:** `agent` `llm` `presentation` `slide` `agentic-ai` `mcp` `openclaw`
 - **Tags:** `devops` `ml` `python`
-- ⭐ 5279 · 🍴 625 · 📅 最后更新 2026-11-23 · 📦 [v2.0.0](https://github.com/icip-cas/PPTAgent/releases/tag/v2.0.0)
+- ⭐ 5285 · 🍴 627 · 📅 最后更新 2026-11-23 · 📦 [v2.0.0](https://github.com/icip-cas/PPTAgent/releases/tag/v2.0.0)
 
 #### [README生成AI](https://github.com/eli64s/readme-ai)
 > 自动生成项目README文档的AI工具
@@ -1571,7 +1571,7 @@
 
 - **Topics:** `coding` `multi-agent` `video-generation` `education`
 - **Tags:** `ml` `python`
-- ⭐ 2458 · 🍴 305 · 📅 最后更新 2026-11-17 · 📦 无 Release
+- ⭐ 2459 · 🍴 305 · 📅 最后更新 2026-11-17 · 📦 无 Release
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#ai与自动化">⬆️ 返回分类</a>
@@ -1588,14 +1588,14 @@
 
 - **Topics:** `quantitative-finance` `machine-learning` `stock-data` `platform` `finance` `algorithmic-trading` `python` `investment` `quant` `quantitative-trading` `quant-dataset` `quant-models` `auto-quant` `fintech` `research-paper` `paper` `research` `deep-learning`
 - **Tags:** `ml` `python`
-- ⭐ 50681 · 🍴 7990 · 📅 最后更新 2026-11-04 · 📦 [v0.9.8](https://github.com/microsoft/qlib/releases/tag/v0.9.8)
+- ⭐ 50707 · 🍴 7997 · 📅 最后更新 2026-11-04 · 📦 [v0.9.8](https://github.com/microsoft/qlib/releases/tag/v0.9.8)
 
 #### [金融强化学习框架](https://github.com/AI4Finance-Foundation/FinRL)
 > 基于强化学习的金融交易算法框架
 
 - **Topics:** `deep-reinforcement-learning` `drl-trading-agents` `stock-trading` `drl-algorithms` `pythorch` `tensorflow2` `drl-framework` `multi-agent-learning` `finance` `stock-markets` `trading-tasks` `openai-gym` `fintech` `algorithmic-trading`
 - **Tags:** `devops` `jupyter notebook` `ml`
-- ⭐ 17200 · 🍴 3667 · 📅 最后更新 2026-11-27 · 📦 [v0.3.8](https://github.com/AI4Finance-Foundation/FinRL/releases/tag/v0.3.8)
+- ⭐ 17210 · 🍴 3668 · 📅 最后更新 2026-11-27 · 📦 [v0.3.8](https://github.com/AI4Finance-Foundation/FinRL/releases/tag/v0.3.8)
 
 #### [InkSight](https://github.com/google-research/inksight)
 > 一个将离线手写内容（如手写笔记照片）转换为在线数字墨水的系统
@@ -1618,14 +1618,14 @@
 
 - **Topics:** `data-analysis` `python` `trending-topics` `news` `hot-news` `docker` `ntfy` `mail` `mcp` `mcp-server` `wechat` `bark` `rss` `ai` `llm` `mcp-servers` `web-search` `dingding` `email` `feishu`
 - **Tags:** `devops` `ml` `typescript` `web`
-- ⭐ 63946 · 🍴 24942 · 📅 最后更新 2026-11-26 · 📦 无 Release
+- ⭐ 63969 · 🍴 24938 · 📅 最后更新 2026-11-29 · 📦 无 Release
 
 #### [Microfeed](https://github.com/microfeed/microfeed)
 > 可能是一款用于聚合各类信息源的工具，帮助用户高效获取感兴趣的内容。
 
 - **Topics:** `cloudflare` `cloudflare-d1` `cloudflare-r2` `cloudflare-zero-trust` `cms` `serverless` `podcast-host` `cloudflare-workers` `cloudflare-queues` `headless-cms` `agentic-cms` `agentic-workflow` `mcp` `mcp-server` `webmcp`
 - **Tags:** `typescript` `web`
-- ⭐ 4145 · 🍴 1432 · 📅 最后更新 2026-11-24 · 📦 [v1.1.0](https://github.com/microfeed/microfeed/releases/tag/v1.1.0)
+- ⭐ 4144 · 🍴 1431 · 📅 最后更新 2026-11-30 · 📦 [v1.1.0](https://github.com/microfeed/microfeed/releases/tag/v1.1.0)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#ai与自动化">⬆️ 返回分类</a>
@@ -1659,7 +1659,7 @@
 
 - **Topics:** `llm` `chatglm` `internlm2` `llama3` `lora` `minicpm` `qwen` `qwen1-5` `chatglm3` `gemma-2b-it` `glm-4` `qwen2` `q-wen`
 - **Tags:** `jupyter notebook` `ml`
-- ⭐ 32884 · 🍴 3168 · 📅 最后更新 2026-11-17 · 📦 无 Release
+- ⭐ 32889 · 🍴 3170 · 📅 最后更新 2026-11-17 · 📦 无 Release
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#ai与自动化">⬆️ 返回分类</a>
@@ -1679,21 +1679,21 @@
 
 - **Topics:** `api` `public-apis` `free` `apis` `list` `development` `software` `public` `resources` `dataset` `open-source` `public-api` `lists`
 - **Tags:** `python`
-- ⭐ 501977 · 🍴 56540 · 📅 最后更新 2026-11-29 · 📦 无 Release
+- ⭐ 502138 · 🍴 56591 · 📅 最后更新 2026-11-30 · 📦 无 Release
 
 #### [croc](https://github.com/schollz/croc)
 > Easily and securely send things from one computer to another :crocodile: :package:
 
 - **Topics:** `file-sharing` `tcp` `golang` `peer-to-peer` `data-transfer` `pake` `transfer`
 - **Tags:** `go`
-- ⭐ 41074 · 🍴 1666 · 📅 最后更新 2026-11-29 · 📦 [v11.6.7](https://github.com/schollz/croc/releases/tag/v11.6.7)
+- ⭐ 41082 · 🍴 1667 · 📅 最后更新 2026-11-29 · 📦 [v11.6.7](https://github.com/schollz/croc/releases/tag/v11.6.7)
 
 #### [danmu_api](https://github.com/huangxd-/danmu_api)
 > 一个人人都能部署的基于 js 的弹幕 API 服务器，支持爱优腾芒哔咪人韩巴狐乐西埋帆红弹幕直接获取，兼容弹弹play的搜索、详情查询和弹幕获取接口规范，并提供日志记录，支持vercel/netlify/edgeone/cloudflare/docker/hf等部署方式，不用提前下载弹幕，没有nas或小鸡也能一键部署。
 
 - **Topics:** `anime` `api` `danmu` `danmuku` `server` `dandanplay`
 - **Tags:** `devops` `javascript` `web`
-- ⭐ 3644 · 🍴 3354 · 📅 最后更新 2026-11-26 · 📦 无 Release
+- ⭐ 3655 · 🍴 3362 · 📅 最后更新 2026-11-29 · 📦 无 Release
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#数据库与数据">⬆️ 返回分类</a>
@@ -1710,7 +1710,7 @@
 
 - **Topics:** `sql` `database` `dbeaver` `gui` `mysql` `postgresql` `db2` `sqlite` `erd` `java` `oracle` `nosql` `sqlserver` `redshift` `jdbc` `ai` `databricks` `snowflake`
 - **Tags:** `cli` `java`
-- ⭐ 52567 · 🍴 4476 · 📅 最后更新 2026-11-29 · 📦 [26.2.5.2](https://github.com/dbeaver/dbeaver/releases/tag/26.2.5.2)
+- ⭐ 52575 · 🍴 4477 · 📅 最后更新 2026-11-29 · 📦 [26.2.5.2](https://github.com/dbeaver/dbeaver/releases/tag/26.2.5.2)
 
 #### [dbeaver-driver-all](https://github.com/moshowgame/dbeaver-driver-all)
 > dbeaver所有jdbc驱动都在这，dbeaver all jdbc drivers ,come and download with me , one package come with all jdbc drivers.
@@ -1732,7 +1732,7 @@
 
 - **Topics:** `dbms` `olap` `analytics` `sql` `big-data` `mpp` `clickhouse` `hacktoberfest` `cpp` `rust` `ai` `cloud-native` `database` `distributed` `embedded` `lakehouse` `self-hosted`
 - **Tags:** `c++` `cli`
-- ⭐ 51227 · 🍴 9341 · 📅 最后更新 2026-11-29 · 📦 [v26.8.50.9-lts](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.50.9-lts)
+- ⭐ 51248 · 🍴 9346 · 📅 最后更新 2026-11-30 · 📦 [v26.9.42.15-stable](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.9.42.15-stable)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#数据库与数据">⬆️ 返回分类</a>
@@ -1752,26 +1752,26 @@
 
 - **Topics:** `rss` `rsshub` `chrome-extension` `firefox-addon` `browser-extension`
 - **Tags:** `typescript` `web`
-- ⭐ 7436 · 🍴 425 · 📅 最后更新 2026-11-27 · 📦 [v2.4.0](https://github.com/DIYgod/RSSHub-Radar/releases/tag/v2.4.0)
+- ⭐ 7437 · 🍴 425 · 📅 最后更新 2026-11-27 · 📦 [v2.4.0](https://github.com/DIYgod/RSSHub-Radar/releases/tag/v2.4.0)
 
 #### [GOODBYEADS](https://github.com/8680/GOODBYEADS)
 > 适用于AdGuard、Quantumult X、SmartDNS的去广告规则，合并优质上游规则并去重整理排列。
 
 - **Topics:** `adblock` `adguard` `adguard-list` `adguardhome` `adblock-list` `adblock-plus` `quantumult-x`
 - **Tags:** `python`
-- ⭐ 1969 · 🍴 71 · 📅 最后更新 2026-10-24 · 📦 无 Release
+- ⭐ 1970 · 🍴 71 · 📅 最后更新 2026-10-24 · 📦 无 Release
 
 #### [GKI_KernelSU_SUSFS](https://github.com/WildKernels/GKI_KernelSU_SUSFS)
 > GKI2 5.10+ Kernels built with KernelSU & SUSFS
 
 - **Topics:** `android` `android-kernel` `kernelsu` `kernelsu-next` `susfs` `susfs4ksu` `google-pixel` `gki` `gki2`
-- ⭐ 1783 · 🍴 6329 · 📅 最后更新 2026-11-28 · 📦 [r23](https://github.com/WildKernels/GKI_KernelSU_SUSFS/releases/tag/r23)
+- ⭐ 1788 · 🍴 6334 · 📅 最后更新 2026-11-30 · 📦 [r23](https://github.com/WildKernels/GKI_KernelSU_SUSFS/releases/tag/r23)
 
 #### [Awesome-PicGo](https://github.com/PicGo/Awesome-PicGo)
 > A collection of awesome projects using PicGo.
 
 - **Topics:** `picgo` `awesome` `awesome-list`
-- ⭐ 1731 · 🍴 161 · 📅 最后更新 2026-11-02 · 📦 无 Release
+- ⭐ 1731 · 🍴 160 · 📅 最后更新 2026-11-02 · 📦 无 Release
 
 #### [Desktop-Cat](https://github.com/1ilit/Desktop-Cat)
 > A desktop kitty that sleeps, wanders around, and keeps you company
@@ -1794,14 +1794,14 @@
 > 各类Awesome清单的集合
 
 - **Topics:** `awesome` `awesome-list` `unicorns` `lists` `resources`
-- ⭐ 544558 · 🍴 38745 · 📅 最后更新 2026-09-02 · 📦 无 Release
+- ⭐ 545099 · 🍴 38765 · 📅 最后更新 2026-09-02 · 📦 无 Release
 
 #### [CS-Notes](https://github.com/CyC2018/CS-Notes)
 > 计算机科学基础知识总结（算法、操作系统等）
 
 - **Topics:** `algorithm` `leetcode` `interview` `computer-science` `system-design` `java` `python` `cpp`
 - **Tags:** `devops` `javascript` `web`
-- ⭐ 186611 · 🍴 50581 · 📅 最后更新 2026-11-27 · 📦 无 Release
+- ⭐ 186617 · 🍴 50580 · 📅 最后更新 2026-11-27 · 📦 无 Release
 
 #### [开源导航](https://github.com/maxiaobang7/ossnav)
 > 开源项目导航工具
@@ -1823,7 +1823,7 @@
 
 - **Topics:** `programming` `tutorials` `tutorial-code` `tutorial-exercises` `free` `awesome-list`
 - **Tags:** `devops` `markdown`
-- ⭐ 566256 · 🍴 52892 · 📅 最后更新 2026-11-19 · 📦 无 Release
+- ⭐ 566463 · 🍴 52902 · 📅 最后更新 2026-11-19 · 📦 无 Release
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#学习资料">⬆️ 返回分类</a>
@@ -1840,10 +1840,73 @@
 
 - **Topics:** `learn-english` `memorizing-words` `typing-practice` `typingspeedtest` `english-learn` `type-words`
 - **Tags:** `vue` `web`
-- ⭐ 12388 · 🍴 1502 · 📅 最后更新 2026-10-16 · 📦 无 Release
+- ⭐ 12410 · 🍴 1507 · 📅 最后更新 2026-10-16 · 📦 无 Release
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#学习资料">⬆️ 返回分类</a>
+</div>
+
+</details>
+
+<a id="开发工具"></a>
+## 🛠 开发工具
+
+<a id="ui-组件库"></a>
+<details>
+<summary>🔽 UI 组件库 (1项)</summary>
+
+#### [Font Awesome图标库](https://github.com/FortAwesome/Font-Awesome)
+> 开源矢量图标库，支持多种框架集成
+
+- **Topics:** `fontawesome` `icons` `webfont` `font` `css` `svg-icons` `svg-sprites`
+- **Tags:** `javascript` `web`
+- ⭐ 77069 · 🍴 12141 · 📅 最后更新 2026-07-15 · 📦 [7.3.1](https://github.com/FortAwesome/Font-Awesome/releases/tag/7.3.1)
+
+<div style="text-align: right;">
+<a href="#top">⬆️ 返回顶部</a> | <a href="#开发工具">⬆️ 返回分类</a>
+</div>
+
+</details>
+
+<a id="健康生活"></a>
+## 🍏 健康生活
+
+<a id="生活厨房"></a>
+<details>
+<summary>🔽 生活厨房 (2项)</summary>
+
+#### [像老乡鸡一样做饭](https://github.com/Gar-b-age/CookLikeHOC)
+> 🥢像老乡鸡🐔那样做饭。已添加2026年发布的《老乡鸡菜品溯源报告 2.0中新出现的菜品。主要部分于2024年完工，非老乡鸡官方仓库。文字来自《老乡鸡菜品溯源报告》，并做归纳、编辑与整理。CookLikeHOC.
+
+- **Tags:** `javascript` `web`
+- ⭐ 24937 · 🍴 2392 · 📅 最后更新 2026-10-03 · 📦 无 Release
+
+#### [今日吃什么](https://github.com/liu-ziting/what-to-eat)
+> 饮食选择推荐工具
+
+- **Topics:** `ai` `gpt` `vibe-coding`
+- **Tags:** `nlp` `vue` `web`
+- ⭐ 3610 · 🍴 527 · 📅 最后更新 2026-01-12 · 📦 无 Release
+
+<div style="text-align: right;">
+<a href="#top">⬆️ 返回顶部</a> | <a href="#健康生活">⬆️ 返回分类</a>
+</div>
+
+</details>
+
+<a id="智慧助手"></a>
+<details>
+<summary>🔽 智慧助手 (1项)</summary>
+
+#### [Home Assistant](https://github.com/home-assistant/home-assistant.io)
+> :blue_book: Home Assistant User documentation
+
+- **Topics:** `documentation` `jekyll` `home-assistant` `hass` `hassio` `hacktoberfest`
+- **Tags:** `html` `ml`
+- ⭐ 10277 · 🍴 8846 · 📅 最后更新 2026-11-29 · 📦 无 Release
+
+<div style="text-align: right;">
+<a href="#top">⬆️ 返回顶部</a> | <a href="#健康生活">⬆️ 返回分类</a>
 </div>
 
 </details>
@@ -1882,73 +1945,10 @@
 
 - **Topics:** `automatic` `genius-invokation-tcg` `genshin` `genshin-impact` `auto-play-game` `yuanshen`
 - **Tags:** `automation` `c#`
-- ⭐ 18405 · 🍴 1378 · 📅 最后更新 2026-11-28 · 📦 [0.67.0](https://github.com/babalae/better-genshin-impact/releases/tag/0.67.0)
+- ⭐ 18433 · 🍴 1378 · 📅 最后更新 2026-11-30 · 📦 [0.67.0](https://github.com/babalae/better-genshin-impact/releases/tag/0.67.0)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#游戏相关">⬆️ 返回分类</a>
-</div>
-
-</details>
-
-<a id="健康生活"></a>
-## 🍏 健康生活
-
-<a id="生活厨房"></a>
-<details>
-<summary>🔽 生活厨房 (2项)</summary>
-
-#### [像老乡鸡一样做饭](https://github.com/Gar-b-age/CookLikeHOC)
-> 🥢像老乡鸡🐔那样做饭。已添加2026年发布的《老乡鸡菜品溯源报告 2.0中新出现的菜品。主要部分于2024年完工，非老乡鸡官方仓库。文字来自《老乡鸡菜品溯源报告》，并做归纳、编辑与整理。CookLikeHOC.
-
-- **Tags:** `javascript` `web`
-- ⭐ 24936 · 🍴 2392 · 📅 最后更新 2026-10-03 · 📦 无 Release
-
-#### [今日吃什么](https://github.com/liu-ziting/what-to-eat)
-> 饮食选择推荐工具
-
-- **Topics:** `ai` `gpt` `vibe-coding`
-- **Tags:** `nlp` `vue` `web`
-- ⭐ 3608 · 🍴 527 · 📅 最后更新 2026-01-12 · 📦 无 Release
-
-<div style="text-align: right;">
-<a href="#top">⬆️ 返回顶部</a> | <a href="#健康生活">⬆️ 返回分类</a>
-</div>
-
-</details>
-
-<a id="智慧助手"></a>
-<details>
-<summary>🔽 智慧助手 (1项)</summary>
-
-#### [Home Assistant](https://github.com/home-assistant/home-assistant.io)
-> :blue_book: Home Assistant User documentation
-
-- **Topics:** `documentation` `jekyll` `home-assistant` `hass` `hassio` `hacktoberfest`
-- **Tags:** `html` `ml`
-- ⭐ 10269 · 🍴 8842 · 📅 最后更新 2026-11-29 · 📦 无 Release
-
-<div style="text-align: right;">
-<a href="#top">⬆️ 返回顶部</a> | <a href="#健康生活">⬆️ 返回分类</a>
-</div>
-
-</details>
-
-<a id="开发工具"></a>
-## 🛠 开发工具
-
-<a id="ui-组件库"></a>
-<details>
-<summary>🔽 UI 组件库 (1项)</summary>
-
-#### [Font Awesome图标库](https://github.com/FortAwesome/Font-Awesome)
-> 开源矢量图标库，支持多种框架集成
-
-- **Topics:** `fontawesome` `icons` `webfont` `font` `css` `svg-icons` `svg-sprites`
-- **Tags:** `javascript` `web`
-- ⭐ 77062 · 🍴 12140 · 📅 最后更新 2026-07-15 · 📦 [7.3.1](https://github.com/FortAwesome/Font-Awesome/releases/tag/7.3.1)
-
-<div style="text-align: right;">
-<a href="#top">⬆️ 返回顶部</a> | <a href="#开发工具">⬆️ 返回分类</a>
 </div>
 
 </details>
@@ -1964,45 +1964,45 @@
 > YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨
 
 - **Tags:** `kotlin`
-- ⭐ 9538 · 🍴 484 · 📅 最后更新 2026-11-13 · 📦 [v1.3.1](https://github.com/CYQawa/YunX/releases/tag/v1.3.1)
+- ⭐ 9652 · 🍴 487 · 📅 最后更新 2026-11-13 · 📦 [v1.3.1](https://github.com/CYQawa/YunX/releases/tag/v1.3.1)
 
 #### [InstallerX-Revived](https://github.com/wxxsfxyzm/InstallerX-Revived)
 > More Expressive InstallerX !
 
 - **Topics:** `android` `dhizuku` `installer` `root` `shizuku` `apk` `apks` `miuix` `md3`
 - **Tags:** `kotlin`
-- ⭐ 7732 · 🍴 281 · 📅 最后更新 2026-11-29 · 📦 [26.09](https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/26.09)
+- ⭐ 7749 · 🍴 282 · 📅 最后更新 2026-11-29 · 📦 [26.09](https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/26.09)
 
 #### [SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova)
 > Kernel-based Android Root Solution & KPM
 
 - **Tags:** `kotlin`
-- ⭐ 7551 · 🍴 1464 · 📅 最后更新 2026-11-17 · 📦 [v3.0.0](https://github.com/SukiSU-Nova/SukiSU-Nova/releases/tag/v3.0.0)
+- ⭐ 7575 · 🍴 1469 · 📅 最后更新 2026-11-17 · 📦 [v3.0.0](https://github.com/SukiSU-Nova/SukiSU-Nova/releases/tag/v3.0.0)
 
 #### [legado-with-MD3](https://github.com/HapeLee/legado-with-MD3)
 > 使用 Material Design 3 全新设计的阅读 3.0
 
 - **Tags:** `kotlin`
-- ⭐ 7361 · 🍴 857 · 📅 最后更新 2026-11-29 · 📦 [3.26.31](https://github.com/HapeLee/legado-with-MD3/releases/tag/3.26.31)
+- ⭐ 7389 · 🍴 860 · 📅 最后更新 2026-11-29 · 📦 [3.26.31](https://github.com/HapeLee/legado-with-MD3/releases/tag/3.26.31)
 
 #### [legado](https://github.com/LegadoTeam/legado)
 > Legado 3.0 Book Reader with powerful controls 
 
 - **Tags:** `kotlin`
-- ⭐ 2067 · 🍴 479 · 📅 最后更新 2026-11-23 · 📦 [3.26101819](https://github.com/LegadoTeam/legado/releases/tag/3.26101819)
+- ⭐ 2080 · 🍴 482 · 📅 最后更新 2026-11-23 · 📦 [3.26101819](https://github.com/LegadoTeam/legado/releases/tag/3.26101819)
 
 #### [wenku8reader](https://github.com/15dd/wenku8reader)
 > 第三方轻小说文库app
 
 - **Topics:** `android` `material-design-3` `novelreader` `wenku8` `lightnovel` `kotlin` `kotlin-android` `md3` `novel` `material-you` `hikarinovel`
 - **Tags:** `kotlin`
-- ⭐ 1785 · 🍴 31 · 📅 最后更新 2026-02-22 · 📦 [bye](https://github.com/15dd/wenku8reader/releases/tag/bye)
+- ⭐ 1784 · 🍴 31 · 📅 最后更新 2026-02-22 · 📦 [bye](https://github.com/15dd/wenku8reader/releases/tag/bye)
 
 #### [SuperLyric](https://github.com/HChenX/SuperLyric)
 > 歌词获取器 \| Super Lyric Getter
 
 - **Tags:** `kotlin`
-- ⭐ 580 · 🍴 31 · 📅 最后更新 2026-11-25 · 📦 [4.2](https://github.com/HChenX/SuperLyric/releases/tag/4.2)
+- ⭐ 581 · 🍴 31 · 📅 最后更新 2026-11-25 · 📦 [4.2](https://github.com/HChenX/SuperLyric/releases/tag/4.2)
 
 #### [SuperLyricApi](https://github.com/HChenX/SuperLyricApi)
 > Super Lyric API
@@ -2025,31 +2025,31 @@
 
 - **Topics:** `awesome` `awesome-list` `deepseek-harness` `dsh` `dsh-plugin`
 - **Tags:** `javascript` `web`
-- ⭐ 25837 · 🍴 10082 · 📅 最后更新 2026-11-28 · 📦 无 Release
+- ⭐ 25897 · 🍴 10178 · 📅 最后更新 2026-11-29 · 📦 无 Release
 
 #### [Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)
 > Codex Dream Skin
 
 - **Tags:** `javascript` `web`
-- ⭐ 15497 · 🍴 1406 · 📅 最后更新 2026-10-15 · 📦 [v1.5.21](https://github.com/Fei-Away/Codex-Dream-Skin/releases/tag/v1.5.21)
+- ⭐ 15495 · 🍴 1406 · 📅 最后更新 2026-10-15 · 📦 [v1.5.21](https://github.com/Fei-Away/Codex-Dream-Skin/releases/tag/v1.5.21)
 
 #### [Mineradio-paused](https://github.com/XxHuberrr/Mineradio-paused)
 > Mineradio 官网：mineradio.cn ｜ 一款以电影镜头、粒子视觉和歌词舞台为核心的沉浸式音乐播放器。
 
 - **Tags:** `javascript` `web`
-- ⭐ 11483 · 🍴 908 · 📅 最后更新 2026-11-09 · 📦 [v2.2.0](https://github.com/XxHuberrr/Mineradio-paused/releases/tag/v2.2.0)
+- ⭐ 11489 · 🍴 908 · 📅 最后更新 2026-11-09 · 📦 [v2.2.0](https://github.com/XxHuberrr/Mineradio-paused/releases/tag/v2.2.0)
 
 #### [claude-opus-5-5-demo](https://github.com/riba2534/claude-opus-5-5-demo)
 > claude-opus-5-5-demo
 
 - **Tags:** `javascript` `web`
-- ⭐ 1467 · 🍴 198 · 📅 最后更新 2026-11-12 · 📦 无 Release
+- ⭐ 1469 · 🍴 199 · 📅 最后更新 2026-11-12 · 📦 无 Release
 
 #### [jizhi-mod](https://github.com/xxnuo/jizhi-mod)
 > 浮生梦 - 简约美观的自定义新标签页的浏览器扩展，在新标签页上展示中国经典诗词。支持 Chrome/Edge/Firefox 等浏览器。原名：几枝夏
 
 - **Tags:** `javascript` `web`
-- ⭐ 69 · 🍴 4 · 📅 最后更新 2026-10-30 · 📦 [v1.3.3](https://github.com/xxnuo/jizhi-mod/releases/tag/v1.3.3)
+- ⭐ 68 · 🍴 4 · 📅 最后更新 2026-10-30 · 📦 [v1.3.3](https://github.com/xxnuo/jizhi-mod/releases/tag/v1.3.3)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2066,22 +2066,22 @@
 
 - **Topics:** `cookbook` `recipes` `cooking` `dishes` `chinese`
 - **Tags:** `devops`
-- ⭐ 104382 · 🍴 11241 · 📅 最后更新 2026-11-17 · 📦 [1.6.0](https://github.com/Anduin2017/HowToCook/releases/tag/1.6.0)
+- ⭐ 104406 · 🍴 11240 · 📅 最后更新 2026-11-17 · 📦 [1.6.0](https://github.com/Anduin2017/HowToCook/releases/tag/1.6.0)
 
 #### [preserve-cd](https://github.com/skywind3000/preserve-cd)
 > Game Preservation Project
 
-- ⭐ 7046 · 🍴 756 · 📅 最后更新 2024-11-01 · 📦 无 Release
+- ⭐ 7045 · 🍴 756 · 📅 最后更新 2024-11-01 · 📦 无 Release
 
 #### [TrickyStore](https://github.com/5ec1cff/TrickyStore)
 > 无描述
 
-- ⭐ 6522 · 🍴 415 · 📅 最后更新 2025-11-30 · 📦 [1.4.1](https://github.com/5ec1cff/TrickyStore/releases/tag/1.4.1)
+- ⭐ 6524 · 🍴 415 · 📅 最后更新 2025-11-30 · 📦 [1.4.1](https://github.com/5ec1cff/TrickyStore/releases/tag/1.4.1)
 
 #### [best-windows-apps](https://github.com/stackia/best-windows-apps)
 > 推荐好用、优秀的 Windows 应用
 
-- ⭐ 4170 · 🍴 293 · 📅 最后更新 2026-09-06 · 📦 无 Release
+- ⭐ 4170 · 🍴 292 · 📅 最后更新 2026-09-06 · 📦 无 Release
 
 #### [rss-recomanded](https://github.com/amazingcoderpro/rss-recomanded)
 > 值得推荐 RSS 订阅源整理，不定时持续更新
@@ -2104,7 +2104,7 @@
 
 - **Topics:** `g14` `mux` `aura` `g-helper` `armoury` `strix` `asus` `tuf` `rog` `nvidia` `overclock` `gpu` `ally` `amd` `power` `g16` `intel` `cpu` `fan` `ghelper`
 - **Tags:** `c#`
-- ⭐ 16238 · 🍴 709 · 📅 最后更新 2026-11-25 · 📦 [v0.291](https://github.com/seerge/g-helper/releases/tag/v0.291)
+- ⭐ 16250 · 🍴 711 · 📅 最后更新 2026-11-25 · 📦 [v0.291](https://github.com/seerge/g-helper/releases/tag/v0.291)
 
 #### [jynew](https://github.com/jynew/jynew)
 > JinYongLegend-like RPG Game Framework with full Modding support and 10+ hours playable samples of game.
@@ -2118,7 +2118,7 @@
 
 - **Topics:** `dotnet` `genshin` `genshin-impact` `hoyoverse` `hutao` `mihoyo` `snap-hutao` `windows` `yuanshen`
 - **Tags:** `c#`
-- ⭐ 946 · 🍴 45 · 📅 最后更新 2026-11-29 · 📦 [2.0.2](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/tag/2.0.2)
+- ⭐ 947 · 🍴 45 · 📅 最后更新 2026-11-29 · 📦 [2.0.2](https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered/releases/tag/2.0.2)
 
 #### [OKXTraces](https://github.com/hoge-jafer/OKXTraces)
 > 无描述
@@ -2140,7 +2140,7 @@
 > 无描述
 
 - **Tags:** `html` `ml`
-- ⭐ 3864 · 🍴 625 · 📅 最后更新 2026-08-31 · 📦 无 Release
+- ⭐ 3866 · 🍴 625 · 📅 最后更新 2026-11-29 · 📦 无 Release
 
 #### [dongguaTV](https://github.com/Minerchu/dongguaTV)
 > 冬瓜TV —— 打造你的私人 Netflix！TMDb 智能刮削 + 全网聚合 + 极速播放
@@ -2152,7 +2152,7 @@
 > 将Chunqiu Detector-Problem solution写进 README并对其维护修改跟进等，方便求助者查阅。 （内容来自探索发现并测试，部分摘录自检测源码)
 
 - **Tags:** `html` `ml`
-- ⭐ 615 · 🍴 37 · 📅 最后更新 2026-11-20 · 📦 无 Release
+- ⭐ 617 · 🍴 37 · 📅 最后更新 2026-11-20 · 📦 无 Release
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2168,14 +2168,14 @@
 > 欢迎来到电子书下载宝库，一个汇聚了各类电子书下载链接的地方。无论你是喜欢阅读经典文学、经管励志、终身学习、职场创业、技术手册还是其他类型的书籍，这里都能满足你的需求。 该库涵盖了帆书app(原樊登读书)、微信读书、京东读书、喜马拉雅等读书app的大部分电子书。
 
 - **Tags:** `python`
-- ⭐ 24494 · 🍴 3398 · 📅 最后更新 2026-01-13 · 📦 无 Release
+- ⭐ 24525 · 🍴 3403 · 📅 最后更新 2026-01-13 · 📦 无 Release
 
 #### [AdGuardHomeRules](https://github.com/BlueSkyXN/AdGuardHomeRules)
 > 高达百万级规则！由我原创&整理的 AdGuardHomeRules ADH广告拦截过滤规则！打造全网最强最全规则集
 
 - **Topics:** `adguard` `adguardhome` `adguard-blocklist` `adguard-list`
 - **Tags:** `python`
-- ⭐ 2162 · 🍴 191 · 📅 最后更新 2025-12-23 · 📦 [3.4.1](https://github.com/BlueSkyXN/AdGuardHomeRules/releases/tag/3.4.1)
+- ⭐ 2163 · 🍴 191 · 📅 最后更新 2025-12-23 · 📦 [3.4.1](https://github.com/BlueSkyXN/AdGuardHomeRules/releases/tag/3.4.1)
 
 #### [humanizer-zh-moli](https://github.com/moli238/humanizer-zh-moli)
 > 迭代的 Humanizer-zh 中文分支
@@ -2197,13 +2197,13 @@
 > Enhancer of ForgeStore, Extreme hiding of detection points from unlocking bootloader.
 
 - **Tags:** `rust`
-- ⭐ 683 · 🍴 50 · 📅 最后更新 2026-09-05 · 📦 [1.0.0](https://github.com/XtrLumen/FS-Enhancer-Extreme/releases/tag/1.0.0)
+- ⭐ 684 · 🍴 50 · 📅 最后更新 2026-09-05 · 📦 [1.0.0](https://github.com/XtrLumen/FS-Enhancer-Extreme/releases/tag/1.0.0)
 
 #### [Duck-ToolBox](https://github.com/eltavine/Duck-ToolBox)
 > KernelSU Module
 
 - **Tags:** `rust`
-- ⭐ 506 · 🍴 78 · 📅 最后更新 2026-11-23 · 📦 [v0.2.2-Stable](https://github.com/eltavine/Duck-ToolBox/releases/tag/v0.2.2-Stable)
+- ⭐ 508 · 🍴 78 · 📅 最后更新 2026-11-23 · 📦 [v0.2.2-Stable](https://github.com/eltavine/Duck-ToolBox/releases/tag/v0.2.2-Stable)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2220,14 +2220,14 @@
 
 - **Topics:** `deepseek` `deepseek-harness` `dsh-plugin` `desktop` `dsh` `dsh-plugin-desktop` `cordis` `cordis-plugin`
 - **Tags:** `typescript` `web`
-- ⭐ 37018 · 🍴 1675 · 📅 最后更新 2026-11-28 · 📦 [v2.0.24-next](https://github.com/anywhere-labs/dsh-desktop/releases/tag/v2.0.24-next)
+- ⭐ 37070 · 🍴 1677 · 📅 最后更新 2026-11-30 · 📦 [v2.0.24-next](https://github.com/anywhere-labs/dsh-desktop/releases/tag/v2.0.24-next)
 
 #### [Tricky-Addon-Update-Target-List](https://github.com/KOWX712/Tricky-Addon-Update-Target-List)
 > A KSU WebUI to configure Tricky Store target.txt
 
 - **Topics:** `root` `webui` `apatch` `kernelsu` `magisk` `magisk-module`
 - **Tags:** `typescript` `web`
-- ⭐ 3562 · 🍴 153 · 📅 最后更新 2026-11-29 · 📦 [v4.4](https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases/tag/v4.4)
+- ⭐ 3566 · 🍴 153 · 📅 最后更新 2026-11-29 · 📦 [v4.4](https://github.com/KOWX712/Tricky-Addon-Update-Target-List/releases/tag/v4.4)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2243,7 +2243,7 @@
 > 芝麻粒
 
 - **Tags:** `java`
-- ⭐ 476 · 🍴 50 · 📅 最后更新 2026-11-14 · 📦 [v1.6.1](https://github.com/aw1y2z/Sesame-M/releases/tag/v1.6.1)
+- ⭐ 479 · 🍴 50 · 📅 最后更新 2026-11-14 · 📦 [v1.6.1](https://github.com/aw1y2z/Sesame-M/releases/tag/v1.6.1)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2259,7 +2259,7 @@
 > Filter lists for uBlock Origin & uBlock Origin Lite
 
 - **Tags:** `adblock filter list`
-- ⭐ 6164 · 🍴 1064 · 📅 最后更新 2026-11-29 · 📦 无 Release
+- ⭐ 6166 · 🍴 1064 · 📅 最后更新 2026-11-30 · 📦 无 Release
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2292,7 +2292,7 @@
 
 - **Topics:** `android` `kernelsu` `magisk`
 - **Tags:** `c`
-- ⭐ 11206 · 🍴 646 · 📅 最后更新 2026-11-08 · 📦 [v1.5.3](https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.3)
+- ⭐ 11225 · 🍴 647 · 📅 最后更新 2026-11-08 · 📦 [v1.5.3](https://github.com/Dr-TSNG/ZygiskNext/releases/tag/v1.5.3)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2325,7 +2325,7 @@
 
 - **Topics:** `openttd` `simulation` `sandbox` `game` `isometric`
 - **Tags:** `c++`
-- ⭐ 8537 · 🍴 1368 · 📅 最后更新 2026-11-28 · 📦 [15.3](https://github.com/OpenTTD/OpenTTD/releases/tag/15.3)
+- ⭐ 8543 · 🍴 1369 · 📅 最后更新 2026-11-29 · 📦 [15.3](https://github.com/OpenTTD/OpenTTD/releases/tag/15.3)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2341,7 +2341,7 @@
 > 简简单单的看直播
 
 - **Tags:** `dart`
-- ⭐ 16285 · 🍴 3241 · 📅 最后更新 2026-08-27 · 📦 无 Release
+- ⭐ 16285 · 🍴 3247 · 📅 最后更新 2026-08-27 · 📦 无 Release
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
@@ -2357,7 +2357,7 @@
 > An even funnier way to disable windows defender (through WSC api)
 
 - **Tags:** `c++`
-- ⭐ 3773 · 🍴 301 · 📅 最后更新 2026-11-14 · 📦 [v1.6.0](https://github.com/es3n1n/defendnot/releases/tag/v1.6.0)
+- ⭐ 3774 · 🍴 301 · 📅 最后更新 2026-11-14 · 📦 [v1.6.0](https://github.com/es3n1n/defendnot/releases/tag/v1.6.0)
 
 <div style="text-align: right;">
 <a href="#top">⬆️ 返回顶部</a> | <a href="#其他工具">⬆️ 返回分类</a>
